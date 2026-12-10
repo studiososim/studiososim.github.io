@@ -93,8 +93,8 @@
 
     .app-directory {
       display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 16px;
-      margin-bottom: 22px;
     }
 
     .app-card {
@@ -111,6 +111,17 @@
     }
 
     .app-card p { margin: .45rem 0; }
+
+    .app-support {
+      margin: 16px 0 22px;
+      text-align: center;
+    }
+
+    .app-support a {
+      color: var(--ink);
+      font-weight: 800;
+      text-underline-offset: .2em;
+    }
 
     .app-actions {
       display: flex;
@@ -243,6 +254,7 @@
     }
 
     @media (max-width: 620px) {
+      .app-directory { grid-template-columns: 1fr; }
       .links { grid-template-columns: 1fr; }
       .policy { padding: 24px 20px 30px; }
       .toolbar { padding: 14px 10px; }
@@ -262,64 +274,114 @@
       <p class="subtitle">Games · Support · Privacy</p>
     </header>
 
-    <div class="app-directory" aria-label="Studio Sosim apps">
-      <section class="app-card" id="tanggu-english-grammar" aria-labelledby="tanggu-english-grammar-title">
-        <h2 id="tanggu-english-grammar-title">탱구 영어문법 · Tanngu English Grammar</h2>
-        <p lang="ko">오늘의 학습, 주제별 문법 문제, 문법독해 자료로 영어를 공부해 보세요. 학습 기록과 즐겨찾기는 기기에 저장됩니다.</p>
-        <p lang="en">Study English with daily grammar lessons, practice questions by topic, and grammar and reading materials. Study history and favorites are stored on your device.</p>
-        <p lang="ja">毎日の文法レッスン、テーマ別の練習問題、文法と読解の教材で英語を学べます。学習履歴とお気に入りは端末に保存されます。</p>
-        <div class="app-actions">
-          <a href="https://apps.apple.com/app/id6836792201">App Store</a>
-          <a href="tanggu-english-exam.html">개인정보 처리방침 · Privacy Policy</a>
-          <a href="tanggu-english-exam-terms.html">이용약관 · Terms of Use</a>
-        </div>
-      </section>
+    <section aria-label="Studio Sosim 앱">
+      <div class="app-directory">
+        <section class="app-card" id="tanggu-number-puzzle" aria-labelledby="tanggu-number-puzzle-title">
+          <h2 id="tanggu-number-puzzle-title">탱구 넘버퍼즐</h2>
+          <p>숫자 퍼즐, 틱택토, 오목을 한곳에서 즐겨 보세요.</p>
+          <div class="app-actions">
+            <a href="https://apps.apple.com/kr/app/id6802496008" aria-label="탱구 넘버퍼즐 App Store">App Store</a>
+            <a href="#number-puzzle-privacy" aria-label="탱구 넘버퍼즐 개인정보처리방침">개인정보처리방침</a>
+          </div>
+        </section>
 
-      <div class="app-card">
-        <h2>Tanggu Word Study · 탱구 영단어</h2>
-        <p><strong>EN:</strong> An offline English vocabulary app with daily 20-word sessions, pronunciation, favorites, and missed-word review. Learning records and settings stay on the device; there is no account, advertising, analytics, or tracking.</p>
-        <p><strong>KO:</strong> 하루 20단어 학습, 영어 발음, 즐겨찾기와 오답 복습을 제공하는 오프라인 영단어 앱입니다. 학습 기록과 설정은 기기에만 저장되며 계정, 광고, 분석과 추적 기능이 없습니다.</p>
-        <div class="app-actions">
-          <a href="tanggu-word-study.html">Privacy &amp; Support · 개인정보처리방침 및 지원</a>
-          <a href="mailto:studiososim@gmail.com">Support: studiososim@gmail.com</a>
-        </div>
+        <section class="app-card" id="tanggu-logic-puzzle" aria-labelledby="tanggu-logic-puzzle-title">
+          <h2 id="tanggu-logic-puzzle-title">탱구 로직퍼즐</h2>
+          <p>넘버 퍼즐, 계산식, 숫자 짝, 수열의 네 가지 문제를 풀어 보세요.</p>
+          <div class="app-actions">
+            <a href="https://apps.apple.com/kr/app/id6807265683" aria-label="탱구 로직퍼즐 App Store">App Store</a>
+            <a href="tanggu-logic-puzzle-privacy.html" aria-label="탱구 로직퍼즐 개인정보처리방침">개인정보처리방침</a>
+          </div>
+        </section>
+
+        <section class="app-card" id="tanggu-solitaire" aria-labelledby="tanggu-solitaire-title">
+          <h2 id="tanggu-solitaire-title">탱구 솔리테어</h2>
+          <p>클래식 솔리테어와 프리셀을 즐기는 카드 게임입니다.</p>
+          <div class="app-actions">
+            <a href="https://apps.apple.com/kr/app/id6807686761" aria-label="탱구 솔리테어 App Store">App Store</a>
+            <a href="tanggu-solitaire.html" aria-label="탱구 솔리테어 개인정보처리방침">개인정보처리방침</a>
+          </div>
+        </section>
+
+        <section class="app-card" id="tanggu-gem-pop" aria-labelledby="tanggu-gem-pop-title">
+          <h2 id="tanggu-gem-pop-title">탱구 젬팝</h2>
+          <p>8×8 보드에 보석 블록을 놓아 가로세로 줄을 완성하세요.</p>
+          <div class="app-actions">
+            <a href="https://apps.apple.com/kr/app/id6808045246" aria-label="탱구 젬팝 App Store">App Store</a>
+            <a href="tanggu-gem-pop.html" aria-label="탱구 젬팝 개인정보처리방침 및 계정 삭제">개인정보처리방침 및 계정 삭제</a>
+          </div>
+        </section>
+
+        <section class="app-card" id="tanggu-arithmetic" aria-labelledby="tanggu-arithmetic-title">
+          <h2 id="tanggu-arithmetic-title">탱구 연산퍼즐</h2>
+          <p>원하는 연산을 골라 암산과 계산 속도에 도전하세요.</p>
+          <div class="app-actions">
+            <a href="https://apps.apple.com/kr/app/id6806772173" aria-label="탱구 연산퍼즐 App Store">App Store</a>
+            <a href="https://tanggu-arithmetic-privacy.suya221123.chatgpt.site/" aria-label="탱구 연산퍼즐 개인정보처리방침">개인정보처리방침</a>
+          </div>
+        </section>
+
+        <section class="app-card" id="tanggu-wire-escape" aria-labelledby="tanggu-wire-escape-title">
+          <h2 id="tanggu-wire-escape-title">탱구 전선탈출</h2>
+          <p>화살표 방향을 살펴 엉킨 전선을 하나씩 풀어 보세요.</p>
+          <div class="app-actions">
+            <a href="https://apps.apple.com/kr/app/id6837163062" aria-label="탱구 전선탈출 App Store">App Store</a>
+            <a href="tanggu-wire-escape.html" aria-label="탱구 전선탈출 개인정보처리방침">개인정보처리방침</a>
+          </div>
+        </section>
+
+        <section class="app-card" id="tanggu-puzzle-garden" aria-labelledby="tanggu-puzzle-garden-title">
+          <h2 id="tanggu-puzzle-garden-title">탱구 퍼즐가든</h2>
+          <p>숫자 힌트로 그림을 완성하고 정원에서 탱구를 찾아보세요.</p>
+          <div class="app-actions">
+            <a href="https://apps.apple.com/kr/app/id6837188597" aria-label="탱구 퍼즐가든 App Store">App Store</a>
+            <a href="tanggu-puzzle-garden.html" aria-label="탱구 퍼즐가든 개인정보처리방침">개인정보처리방침</a>
+          </div>
+        </section>
+
+        <section class="app-card" id="tanggu-match" aria-labelledby="tanggu-match-title">
+          <h2 id="tanggu-match-title">탱구 매치</h2>
+          <p>그림 타일 3매치, 3분 타임어택, 메모리 카드에 도전하세요.</p>
+          <div class="app-actions">
+            <a href="https://apps.apple.com/kr/app/id6810213261" aria-label="탱구 매치 App Store">App Store</a>
+            <a href="tanggu-3-match.html" aria-label="탱구 매치 개인정보처리방침">개인정보처리방침</a>
+          </div>
+        </section>
+
+        <section class="app-card" id="tanggu-run" aria-labelledby="tanggu-run-title">
+          <h2 id="tanggu-run-title">탱구 런</h2>
+          <p>탱구와 점프하며 용암과 파도를 피해 달리기 기록에 도전하세요.</p>
+          <div class="app-actions">
+            <a href="https://apps.apple.com/kr/app/id6806089485" aria-label="탱구 런 App Store">App Store</a>
+            <a href="tanggu-run.html" aria-label="탱구 런 개인정보처리방침">개인정보처리방침</a>
+            <a href="tanggu-run-delete-account.html" aria-label="탱구 런 계정 삭제">계정 삭제</a>
+            <a href="tanggu-run-login.html" aria-label="탱구 런 이메일 로그인">이메일 로그인</a>
+          </div>
+        </section>
+
+        <section class="app-card" id="tanggu-english-grammar" aria-labelledby="tanggu-english-grammar-title">
+          <h2 id="tanggu-english-grammar-title">탱구 영어문법</h2>
+          <p>오늘의 학습, 주제별 문법 문제, 문법독해 자료로 영어를 공부해 보세요.</p>
+          <div class="app-actions">
+            <a href="https://apps.apple.com/kr/app/id6836792201" aria-label="탱구 영어문법 App Store">App Store</a>
+            <a href="tanggu-english-exam.html" aria-label="탱구 영어문법 개인정보처리방침">개인정보처리방침</a>
+            <a href="tanggu-english-exam-terms.html" aria-label="탱구 영어문법 이용약관">이용약관</a>
+          </div>
+        </section>
+
+        <section class="app-card" id="tanggu-word-study" aria-labelledby="tanggu-word-study-title">
+          <h2 id="tanggu-word-study-title">탱구 영어단어</h2>
+          <p>하루 20개씩 영어 단어를 익히고 발음, 즐겨찾기, 오답으로 복습하세요.</p>
+          <div class="app-actions">
+            <a href="https://apps.apple.com/kr/app/id6810951122" aria-label="탱구 영어단어 App Store">App Store</a>
+            <a href="tanggu-word-study.html" aria-label="탱구 영어단어 개인정보처리방침">개인정보처리방침</a>
+          </div>
+        </section>
       </div>
+      <p class="app-support"><a href="mailto:studiososim@gmail.com">고객지원 · Support</a></p>
+    </section>
 
-      <div class="app-card">
-        <h2>Tanggu 3 Match · 탱구 3매치</h2>
-        <p><strong>EN:</strong> A bright triple-tile puzzle with endless stages and a fast 3-minute Time Attack. The game works offline without registration or login. Game progress, nickname, scores, hearts, diamonds, settings, and Time Attack records are stored on the device.</p>
-        <p><strong>KO:</strong> 끝없이 이어지는 스테이지와 빠른 3분 타임어택을 즐기는 밝은 트리플 타일 퍼즐입니다. 회원가입이나 로그인 없이 오프라인에서 플레이할 수 있습니다. 게임 진행, 닉네임, 점수, 하트, 다이아, 설정과 타임어택 기록은 기기에 저장됩니다.</p>
-        <div class="app-actions">
-          <a href="tanggu-3-match.html">Privacy &amp; Support · 개인정보처리방침 및 지원</a>
-          <a href="mailto:studiososim@gmail.com">Support: studiososim@gmail.com</a>
-        </div>
-      </div>
-
-      <div class="app-card">
-        <h2>Tanggu Gem Pop · 탱구-젬팝 · タング・ジェムポップ</h2>
-        <p><strong>EN:</strong> A colorful 8×8 gem block puzzle with Classic and Advance modes. Optional email account and Game Center sign-in are available. Classic best scores can be synchronized to the online leaderboard, while Advance Mode remains on the device.</p>
-        <p><strong>KO:</strong> 클래식과 어드밴스 모드를 즐기는 알록달록한 8×8 젬 블록 퍼즐입니다. 이메일 계정과 Game Center 로그인을 선택할 수 있으며, 클래식 최고 점수는 온라인 순위에 동기화되고 어드밴스 기록은 기기에만 저장됩니다.</p>
-        <p><strong>JA:</strong> クラシックとアドバンスを楽しめるカラフルな8×8ジェムブロックパズルです。メールアカウントとGame Centerを選択でき、クラシック最高スコアはオンラインランキングに同期され、アドバンス記録は端末内に保存されます。</p>
-        <div class="app-actions">
-          <a href="tanggu-gem-pop.html">Privacy &amp; Account Deletion</a>
-          <a href="mailto:studiososim@gmail.com">Support: studiososim@gmail.com</a>
-        </div>
-      </div>
-
-      <div class="app-card">
-        <h2>Tanggu Run · 탱구런 · タング・ラン</h2>
-        <p><strong>EN:</strong> Tanggu Run starts in guest mode. Players may optionally use passwordless email-link login or Apple Game Center on iOS. Supabase stores the app-specific user ID, email address when selected, nickname, best distance, live ranking, diamonds, heart and shop purchases, reward history, inventory, equipped items, themes, and game progress. Guest records are merged when a login is connected, and the login remains active until the player signs out or deletes the account. The current version contains no advertising SDK or ads.</p>
-        <p><strong>KO:</strong> 탱구런은 게스트로 바로 시작하며, 비밀번호 없는 이메일 링크 로그인 또는 iOS의 Apple Game Center 로그인을 선택할 수 있습니다. Supabase 서버에는 탱구런 전용 사용자 ID, 선택한 경우 이메일 주소, 닉네임, 최고 거리, 실시간 순위, 다이아, 하트·상점 구매 내역, 보상 기록, 가방, 착용 장비, 테마와 게임 진행 정보가 저장됩니다. 로그인을 연결하면 게스트 기록을 계정에 병합하며, 직접 로그아웃하거나 계정을 삭제할 때까지 로그인이 유지됩니다. 현재 버전에는 광고 SDK와 광고가 없습니다.</p>
-        <p><strong>JA:</strong> Tanggu Runはゲストとしてすぐに開始でき、パスワード不要のメールリンクログイン、またはiOSのApple Game Centerを任意で利用できます。Supabaseにはアプリ専用ユーザーID、選択時のメールアドレス、ニックネーム、最高距離、リアルタイム順位、ダイヤ、ハート・ショップ購入履歴、報酬履歴、所持品、装備、テーマ、進行状況を保存します。ログイン連携時にはゲスト記録を統合し、明示的なログアウトまたはアカウント削除までログイン状態を保持します。現在のバージョンに広告SDKと広告はありません。</p>
-        <div class="app-actions">
-          <a href="tanggu-run.html">Privacy &amp; Account Deletion</a>
-          <a href="tanggu-run-login.html">Email Login Page · 이메일 로그인</a>
-          <a href="mailto:studiososim@gmail.com">Support: studiososim@gmail.com</a>
-        </div>
-      </div>
-    </div>
-
-    <article class="card" aria-live="polite">
+    <article class="card" id="number-puzzle-privacy" aria-live="polite">
       <p class="policy-label">Tanggu the Bulb · Privacy Policy</p>
       <nav class="toolbar" aria-label="Language selection">
         <button class="lang-button" type="button" data-lang-button="ko" aria-pressed="true">한국어</button>
