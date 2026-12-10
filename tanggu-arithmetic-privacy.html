@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>탱구 연산퍼즐 · 개인정보처리방침 | Studio Sosim</title>
+  <style>
+    @font-face {
+      font-family: "Studio Sosim Noto Sans KR";
+      src: url("assets/fonts/NotoSansKR-Variable.ttf") format("truetype");
+      font-style: normal;
+      font-weight: 100 900;
+      font-display: swap;
+    }
+
+    :root {
+      --sky: #3ca2e8;
+      --sky-deep: #226bb4;
+      --cream: #fffaf0;
+      --paper: rgba(255, 253, 247, 0.97);
+      --ink: #46352f;
+      --muted: #765f56;
+      --line: #d7c4ae;
+      --gold: #f3c65c;
+      --blue-soft: #dceeff;
+      --orange-soft: #ffe1b8;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Studio Sosim Noto Sans KR", sans-serif;
+      line-height: 1.72;
+      background:
+        radial-gradient(circle at 15% 10%, rgba(255,255,255,.55), transparent 24rem),
+        linear-gradient(180deg, var(--sky) 0%, #8bd3f3 36%, #b9e49a 100%);
+    }
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      z-index: -1;
+      border-radius: 50%;
+      background: rgba(255,255,255,.58);
+      filter: blur(1px);
+    }
+
+    body::before { width: 20rem; height: 7rem; left: -4rem; top: 5rem; }
+    body::after { width: 24rem; height: 8rem; right: -6rem; top: 12rem; }
+
+    .shell {
+      width: min(960px, calc(100% - 28px));
+      margin: 0 auto;
+      padding: max(24px, env(safe-area-inset-top)) 0 max(38px, env(safe-area-inset-bottom));
+    }
+
+    .hero {
+      text-align: center;
+      color: white;
+      text-shadow: 0 3px 10px rgba(22, 64, 104, .35);
+      padding: 18px 12px 24px;
+    }
+
+    .hero .brand {
+      margin: 0 0 6px;
+      font-size: clamp(1.95rem, 6vw, 3.35rem);
+      font-weight: 900;
+      letter-spacing: -.04em;
+    }
+
+    .hero .subtitle {
+      margin: 0;
+      font-size: clamp(1rem, 3.2vw, 1.28rem);
+      font-weight: 700;
+      opacity: .96;
+    }
+
+    .card {
+      background: var(--paper);
+      border: 4px solid rgba(91, 67, 57, .82);
+      border-radius: 30px;
+      box-shadow: 0 18px 50px rgba(40, 73, 75, .25);
+      overflow: hidden;
+    }
+
+    .app-directory {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .app-card {
+      padding: clamp(20px, 4vw, 32px);
+      background: var(--paper);
+      border: 4px solid rgba(91, 67, 57, .82);
+      border-radius: 26px;
+      box-shadow: 0 14px 36px rgba(40, 73, 75, .2);
+    }
+
+    .app-card h2 {
+      margin: 0 0 8px;
+      color: #1d5790;
+    }
+
+    .app-card p { margin: .45rem 0; }
+
+    .grammar-jump {
+      display: inline-block;
+      margin-top: 8px;
+      color: inherit;
+      font-weight: 800;
+      text-underline-offset: .2em;
+    }
+
+    #tanggu-english-grammar { grid-column: 1 / -1; }
+
+    .grammar-preview {
+      margin-top: 18px;
+      padding: clamp(14px, 3vw, 22px);
+      border-radius: 18px;
+      background: #eef6ff;
+    }
+
+    .grammar-preview h3 { margin: 0 0 8px; color: #1d5790; }
+
+    .grammar-preview dl {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+      gap: 8px;
+      margin: 12px 0;
+    }
+
+    .grammar-preview dl > div {
+      padding: 8px 12px;
+      background: #fff;
+      border-radius: 12px;
+    }
+
+    .grammar-preview dt { color: #1d5790; font-weight: 850; }
+    .grammar-preview dd { margin: 0; }
+    .grammar-preview summary {
+      width: fit-content;
+      cursor: pointer;
+      font-weight: 800;
+      color: #1d5790;
+    }
+
+    .app-support {
+      margin: 16px 0 22px;
+      text-align: center;
+    }
+
+    .app-support a {
+      color: var(--ink);
+      font-weight: 800;
+      text-underline-offset: .2em;
+    }
+
+    .app-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .app-actions a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 46px;
+      padding: 9px 16px;
+      border: 2px solid #6b5148;
+      border-radius: 999px;
+      color: var(--ink);
+      background: var(--blue-soft);
+      font-weight: 850;
+      text-decoration: none;
+    }
+
+    .policy-label {
+      margin: 0;
+      padding: 18px 20px 0;
+      text-align: center;
+      color: #2f5f83;
+      font-weight: 900;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      padding: 18px;
+      background: rgba(255, 246, 224, .88);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .lang-button {
+      appearance: none;
+      border: 2px solid #755b51;
+      border-radius: 999px;
+      background: white;
+      color: var(--ink);
+      padding: 10px 19px;
+      font: inherit;
+      font-weight: 800;
+      cursor: pointer;
+      transition: transform .15s ease, background .15s ease;
+    }
+
+    .lang-button:hover { transform: translateY(-1px); }
+    .lang-button[aria-pressed="true"] { background: var(--gold); }
+
+    .policy {
+      display: none;
+      padding: clamp(22px, 5vw, 52px);
+    }
+
+    .policy.active { display: block; }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.65rem, 5vw, 2.5rem);
+      line-height: 1.25;
+      text-align: center;
+    }
+
+    .effective {
+      margin: 8px 0 30px;
+      text-align: center;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    h2 {
+      margin: 2.35rem 0 .7rem;
+      font-size: clamp(1.18rem, 3.8vw, 1.48rem);
+      line-height: 1.35;
+      color: #2f5f83;
+    }
+
+    p { margin: .6rem 0; }
+
+    ul {
+      margin: .55rem 0 1rem;
+      padding-left: 1.35rem;
+    }
+
+    li { margin: .35rem 0; }
+
+    .notice {
+      margin: 1.25rem 0;
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: #fff3cf;
+      border: 1px solid #e7c66f;
+    }
+
+    .links {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 34px;
+    }
+
+    .link-button {
+      display: flex;
+      min-height: 54px;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      border: 2px solid #6b5148;
+      border-radius: 18px;
+      padding: 11px 14px;
+      color: var(--ink);
+      font-weight: 850;
+      text-decoration: none;
+    }
+
+    .link-button.google { background: var(--blue-soft); }
+    .link-button.contact { background: var(--orange-soft); }
+
+    .footer {
+      text-align: center;
+      color: rgba(53, 65, 60, .78);
+      font-size: .9rem;
+      padding: 18px 12px 0;
+    }
+
+    @media (max-width: 620px) {
+      .app-directory { grid-template-columns: 1fr; }
+      .links { grid-template-columns: 1fr; }
+      .policy { padding: 24px 20px 30px; }
+      .toolbar { padding: 14px 10px; }
+      .lang-button { flex: 1 1 28%; padding-inline: 10px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .lang-button { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <p class="brand">탱구 연산퍼즐</p>
+      <a class="grammar-jump" href="./">Studio Sosim 홈페이지</a>
+    </header>
+    <article class="card">
+      <div class="policy active">
+        <h1>개인정보처리방침</h1>
+        <p class="effective">Studio Sosim · 2026년 9월 29일 개정</p>
+        <p><a href="#english" lang="en">English privacy policy</a></p>
+<section id="overview">01<h2>개요</h2>
+<p>Studio Sosim(이하 “개발자”)은 탱구 연산퍼즐 이용자의 개인정보를 중요하게 생각합니다. 본 방침은 앱이 어떤 정보를 처리하는지, 그 정보가 어디에 저장되는지, 이용자가 어떻게 삭제를 요청할 수 있는지 설명합니다.</p>
+현재 버전 핵심 안내<p>별도 회원가입은 필요하지 않습니다. 브레인 테스트와 스피드 리그의 온라인 순위에 Supabase를 사용하며, iOS 1.0.2부터 Google AdMob 배너 및 선택형 보상 광고와 UMP 동의 관리를 사용합니다. 이전 버전과 다른 플랫폼의 기능은 다를 수 있습니다.</p>
+</section>
+<section id="data">02<h2>수집·저장하는 정보</h2>
+<h3>기기에 저장되는 정보</h3>
+<ul><li>사용자가 입력하거나 앱이 임의 생성한 닉네임</li><li>최고 점수, 마지막 점수, 정답 수와 게임 진행 기록</li><li>하트 수량과 충전 시간</li><li>언어, 난이도, 숫자 범위와 연산기호 선택 등 앱 설정</li></ul><p>하트·설정·개인 기록은 기기에 저장됩니다. 온라인 순위를 위해 닉네임, 앱이 생성한 익명 식별값, 모드별 최고 점수와 갱신 정보가 Supabase 서버로 전송됩니다. 순위표에는 닉네임·점수·등수가 공개됩니다. 서버 운영 과정에서 IP 주소 등 접속 로그가 처리될 수 있습니다.</p>
+<h3>수집하지 않는 정보</h3>
+<p>게임 이용에 실명, 이메일, 전화번호, 연락처, 정확한 위치, 사진, 음성, 결제 정보나 비밀번호를 요구하지 않습니다. 닉네임에 개인정보를 넣지 마세요. 이메일로 문의하면 회신과 요청 처리에 필요한 이메일 주소와 문의 내용이 처리됩니다.</p>
+</section>
+<section id="children">03<h2>아동의 개인정보</h2>
+<p>이 앱은 다양한 연령의 이용자가 사용하는 연산 게임입니다. 보호자는 닉네임에 개인정보를 넣지 않도록 지도하고 광고와 온라인 순위 이용을 확인해 주세요. 아동의 개인정보가 부적절하게 제공되었다고 판단되면 아래 연락처로 삭제를 요청할 수 있습니다.</p>
+<p>아동이 문의 이메일을 보낼 필요가 있는 경우 보호자의 도움을 받아 주시기 바랍니다.</p>
+</section>
+<section id="third-parties">04<h2>제3자 서비스와 광고</h2>
+<p>Google AdMob은 배너와 사용자가 선택한 보상 광고를 제공합니다. Google SDK는 IP 기반 대략적 위치, 기기 식별값, 광고 노출·상호작용, 오류·성능 정보를 광고 제공·분석·오류 개선 목적으로 처리할 수 있습니다. 이 버전은 iOS 추적 권한을 요청하지 않으며 IDFA 접근을 허용받지 않습니다.</p>
+<p>Google UMP로 필요한 지역의 동의를 광고 요청 전에 확인합니다. 제공되는 경우 앱의 ‘광고 개인정보 설정’에서 선택을 바꿀 수 있습니다. Supabase는 온라인 순위를 위한 데이터를 처리합니다. 각 서비스의 정책과 보관 방식이 적용되며 국외 서버에서 처리될 수 있습니다.</p>
+<p><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google 개인정보처리방침</a> · <a href="https://supabase.com/privacy" rel="noopener noreferrer">Supabase 개인정보처리방침</a></p>
+</section>
+<section id="retention">05<h2>보관 기간과 데이터 삭제</h2>
+<p>로컬 기록은 사용자가 앱 데이터를 지우거나 앱을 삭제할 때까지 기기에 남습니다. 순위 데이터는 순위 제공에 필요한 동안 또는 삭제 요청을 처리할 때까지 보관됩니다. 앱 삭제만으로 서버 순위 데이터가 삭제되지는 않습니다. 광고 서비스의 데이터는 해당 제공자의 정책에 따라 보관됩니다.</p>
+DATA DELETION<h3>데이터를 삭제하는 방법</h3>
+<li>기기의 설정에서 앱의 저장공간/데이터를 삭제하거나</li><li>앱을 기기에서 삭제합니다.</li><p>서버 순위 삭제를 요청하려면 아래 이메일로 앱 이름과 닉네임을 보내 주세요. 본인 확인에 필요한 최소한의 정보를 확인한 뒤 요청을 처리합니다. 비밀번호나 민감한 정보는 보내지 마세요.</p>
+<a href="mailto:studiososim@gmail.com?subject=%ED%83%B1%EA%B5%AC%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">studiososim@gmail.com</a></section>
+<section id="rights">06<h2>이용자 권리·문의·변경</h2>
+<p>개인정보 처리, 데이터 삭제 또는 앱 이용에 관한 질문은 <a href="mailto:studiososim@gmail.com">studiososim@gmail.com</a>으로 보내 주세요. 정책 내용이 변경되면 이 페이지의 최종 수정일을 갱신하며, 중요한 변경은 앱 안에서도 알립니다.</p>
+개발자Studio Sosim앱탱구 연산퍼즐문의studiososim@gmail.com</section>
+<section id="english" lang="en">EN<h2>Privacy Policy — English</h2>
+<p>Updated September 29, 2026. Studio Sosim provides Tanggu Arithmetic Puzzle without requiring a separate sign-up. iOS 1.0.2 includes Supabase leaderboards, Google AdMob banners and optional rewarded ads, and Google UMP consent management. Older versions and other platforms may differ.</p>
+<h3>Game data</h3>
+<p>Hearts, settings and personal history are stored on the device. Nickname, an app-generated anonymous identifier, best scores by mode and update information are sent to Supabase for rankings. Nickname, rank and score are visible on the leaderboard. Service connection logs may include IP addresses. Do not use personal information in your nickname. Support emails are processed to respond to your request.</p>
+<h3>Advertising and choices</h3>
+<p>Google SDKs may process approximate location inferred from IP, device identifiers, ad views and interactions, crashes and performance data for advertising, analytics and reliability. This version does not request iOS tracking authorization or obtain IDFA access. UMP checks consent where required before ad requests. Available choices can be changed through Ad privacy settings. Google and Supabase apply their own policies; processing may occur outside your country.</p>
+<h3>Children, retention and deletion</h3>
+<p>Parents should supervise use of nicknames, rankings and ads. Local data remains until app data is cleared or the app is uninstalled. Server leaderboard records remain as needed for rankings or until a deletion request is processed. Uninstalling does not delete server records. Contact studiososim@gmail.com with the app name and nickname for privacy questions or server-data deletion; we may request minimal information to verify ownership. Third-party data retention follows their policies.</p>
+<p><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a> · <a href="https://supabase.com/privacy" rel="noopener noreferrer">Supabase Privacy Policy</a></p>
+<p>Some artwork was created with AI assistance. Typography uses Noto Sans KR under the <a>SIL Open Font License 1.1</a>.</p>
+</section>
+        <p><a href="mailto:studiososim@gmail.com">고객지원 및 데이터 삭제 문의</a></p>
+      </div>
+    </article>
+    <p class="footer"><a href="assets/fonts/OFL-NotoSansKR.txt">Noto Sans KR 라이선스</a> · © 2026 Studio Sosim</p>
+  </main>
+</body>
+</html>
