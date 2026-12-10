@@ -112,6 +112,47 @@
 
     .app-card p { margin: .45rem 0; }
 
+    .grammar-jump {
+      display: inline-block;
+      margin-top: 8px;
+      color: inherit;
+      font-weight: 800;
+      text-underline-offset: .2em;
+    }
+
+    #tanggu-english-grammar { grid-column: 1 / -1; }
+
+    .grammar-preview {
+      margin-top: 18px;
+      padding: clamp(14px, 3vw, 22px);
+      border-radius: 18px;
+      background: #eef6ff;
+    }
+
+    .grammar-preview h3 { margin: 0 0 8px; color: #1d5790; }
+
+    .grammar-preview dl {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+      gap: 8px;
+      margin: 12px 0;
+    }
+
+    .grammar-preview dl > div {
+      padding: 8px 12px;
+      background: #fff;
+      border-radius: 12px;
+    }
+
+    .grammar-preview dt { color: #1d5790; font-weight: 850; }
+    .grammar-preview dd { margin: 0; }
+    .grammar-preview summary {
+      width: fit-content;
+      cursor: pointer;
+      font-weight: 800;
+      color: #1d5790;
+    }
+
     .app-support {
       margin: 16px 0 22px;
       text-align: center;
@@ -272,6 +313,7 @@
     <header class="hero">
       <p class="brand">Studio Sosim</p>
       <p class="subtitle">Games · Support · Privacy</p>
+      <a class="grammar-jump" href="#tanggu-english-grammar">탱구 영어문법 예문 보기</a>
     </header>
 
     <section aria-label="Studio Sosim 앱">
@@ -364,8 +406,47 @@
           <p>오늘의 학습, 주제별 문법 문제, 문법독해 자료로 영어를 공부해 보세요.</p>
           <div class="app-actions">
             <a href="https://apps.apple.com/kr/app/id6836792201" aria-label="탱구 영어문법 App Store">App Store</a>
+            <a href="https://play.google.com/apps/testing/com.studiososim.seulgienglishpractice" aria-label="탱구 영어문법 Google Play 비공개 테스트 참여">Google Play 비공개 테스트</a>
             <a href="tanggu-english-exam.html" aria-label="탱구 영어문법 개인정보처리방침">개인정보처리방침</a>
             <a href="tanggu-english-exam-terms.html" aria-label="탱구 영어문법 이용약관">이용약관</a>
+          </div>
+          <p>Android 앱은 비공개 테스트 중이에요. 등록된 Google 계정으로 참여할 수 있어요.</p>
+
+          <div class="grammar-preview">
+            <h3>문법 미리보기 · 학교에 가다</h3>
+            <p>같은 상황도 습관, 진행 중인 일, 이미 일어난 일에 따라 동사의 형태가 달라져요.</p>
+            <dl>
+              <div>
+                <dt>현재 · 평소 습관</dt>
+                <dd lang="en">She <strong>goes</strong> to school.</dd>
+                <dd>그녀는 평소에 학교에 다녀요.</dd>
+              </div>
+              <div>
+                <dt>현재진행 · 지금 하는 일</dt>
+                <dd lang="en">She <strong>is going</strong> to school.</dd>
+                <dd>그녀는 지금 학교에 가는 중이에요.</dd>
+              </div>
+              <div>
+                <dt>과거 · 이미 일어난 일</dt>
+                <dd lang="en">She <strong>went</strong> to school yesterday.</dd>
+                <dd>그녀는 어제 학교에 갔어요.</dd>
+              </div>
+              <div>
+                <dt>과거 의문문 · 했는지 묻기</dt>
+                <dd lang="en"><strong>Did</strong> she <strong>go</strong> to school yesterday?</dd>
+                <dd>그녀는 어제 학교에 갔나요?</dd>
+              </div>
+              <div>
+                <dt>현재완료 · 지금 남은 결과</dt>
+                <dd lang="en">She <strong>has gone</strong> to school.</dd>
+                <dd>그녀는 학교에 가서 지금 여기 없어요.</dd>
+              </div>
+            </dl>
+            <p lang="en">Did she ___ to school yesterday? <span>(go / went)</span></p>
+            <details>
+              <summary>정답과 해설 보기</summary>
+              <p>정답은 <strong lang="en">go</strong>예요. 과거를 나타내는 <strong lang="en">did</strong>가 이미 있으므로 뒤에는 동사원형을 써요.</p>
+            </details>
           </div>
         </section>
 
