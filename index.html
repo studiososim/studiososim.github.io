@@ -112,6 +112,39 @@
 
     .app-card p { margin: .45rem 0; }
 
+    #tanggu-3-tiles {
+      grid-column: 1 / -1;
+      background: linear-gradient(110deg, #fffdf6 42%, #e2f6ff);
+      display: grid;
+      grid-template-columns: 116px minmax(0, 1fr);
+      align-items: center;
+      gap: 12px 25px;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    #tanggu-3-tiles img { width: 100%; height: auto; border-radius: 23%; display: block; box-shadow: 0 5px 10px #12395822; }
+    #tanggu-3-tiles h2 { margin: 0; line-height: 1.4; }
+    #tanggu-3-tiles h2 a { color: inherit; text-decoration: none; }
+    #tanggu-3-tiles h2 a:hover { text-decoration: underline; }
+    #tanggu-3-tiles .app-actions { grid-column: 2; margin-top: 0; }
+    #tanggu-3-tiles .app-actions a:first-child { background: #ffdf79; }
+    #tanggu-3-tiles .tile-status { color: #2f626e; font-weight: 700; font-size: .92rem; }
+    #tanggu-3-tiles p { margin: .26rem 0 0; }
+    @media (min-width: 641px) {
+      #tanggu-3-tiles img { grid-row: 1 / 3; }
+    }
+    @media (max-width: 640px) {
+      #tanggu-3-tiles { grid-template-columns: 66px minmax(0, 1fr); column-gap: 14px; padding: 20px 16px; }
+      #tanggu-3-tiles .tile-summary { display: contents; }
+      #tanggu-3-tiles h2 { font-size: 1.25rem; }
+      #tanggu-3-tiles h2 span { display: block; font-size: .94rem; }
+      #tanggu-3-tiles p, #tanggu-3-tiles .app-actions { grid-column: 1/-1; }
+      #tanggu-3-tiles p { margin: 0; }
+      #tanggu-3-tiles .app-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+      #tanggu-3-tiles .app-actions a { font-size: .94rem; padding: 8px 10px; justify-content: center; }
+      #tanggu-3-tiles .app-actions a:last-child { grid-column: 1/-1; }
+    }
+
     .grammar-jump {
       display: inline-block;
       margin-top: 8px;
@@ -318,6 +351,20 @@
 
     <section aria-label="Studio Sosim 앱">
       <div class="app-directory">
+        <section class="app-card" id="tanggu-3-tiles" aria-labelledby="tanggu-3-tiles-title" lang="ko">
+          <img src="assets/tanggu-3-tiles/icon.png" alt="" width="116" height="116">
+          <div class="tile-summary">
+            <h2 id="tanggu-3-tiles-title"><a href="tanggu-3-tiles.html">탱구3타일 <span lang="en">Tanggu 3 Tiles</span></a></h2>
+            <p class="tile-status">iOS · Android 개발 테스트 중 <span lang="en">/ In testing</span></p>
+            <p>탱구와 함께 같은 그림 타일을 세 장씩 모아 보세요. 열 판마다 도전 스테이지가 열려요.</p>
+          </div>
+          <div class="app-actions">
+            <a href="tanggu-3-tiles.html" aria-label="탱구3타일 게임 소개와 연습">게임 소개</a>
+            <a href="tanggu-3-tiles.html#support" aria-label="탱구3타일 고객지원">고객지원</a>
+            <a href="tanggu-3-tiles-privacy.html" aria-label="탱구3타일 개인정보처리방침">개인정보처리방침</a>
+          </div>
+        </section>
+
         <section class="app-card" id="tanggu-brain-puzzle" aria-labelledby="tanggu-brain-puzzle-title">
           <h2 id="tanggu-brain-puzzle-title">탱구 브레인퍼즐 · Tanggu Brain Puzzle</h2>
           <p>나무 큐브를 돌려 세고, 목표 합이 되는 사각형을 찾고, 색 조각으로 모양을 채워 보세요.</p>

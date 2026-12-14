@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 112 112">
+ <defs>
+  <radialGradient id="rose" cx=".32" cy=".23" r=".76" fx=".25" fy=".19">
+   <stop stop-color="#ffb2cf"/><stop offset=".24" stop-color="#ff619a"/>
+   <stop offset=".55" stop-color="#ff1a68"/><stop offset=".82" stop-color="#dc0044"/>
+   <stop offset=".92" stop-color="#be003b"/><stop offset="1" stop-color="#ff4474"/>
+  </radialGradient>
+  <radialGradient id="berry" cx=".34" cy=".25" r=".77" fx=".29" fy=".19">
+   <stop stop-color="#ffacc9"/><stop offset=".22" stop-color="#ff599a"/>
+   <stop offset=".52" stop-color="#ff206a"/><stop offset=".81" stop-color="#ec003d"/>
+   <stop offset=".92" stop-color="#cc003f"/><stop offset="1" stop-color="#fc5075"/>
+  </radialGradient>
+  <radialGradient id="hollow"><stop stop-color="#740028"/><stop offset=".57" stop-color="#c20040"/><stop offset="1" stop-color="#f62d62" stop-opacity="0"/></radialGradient>
+  <radialGradient id="shade"><stop stop-color="#70023f" stop-opacity=".65"/><stop offset="1" stop-color="#78003c" stop-opacity="0"/></radialGradient>
+  <radialGradient id="leaf" cx=".39" cy=".24" r=".78">
+   <stop stop-color="#efff72"/><stop offset=".34" stop-color="#a1ee0d"/><stop offset=".72" stop-color="#53bd09"/><stop offset=".92" stop-color="#0a890f"/><stop offset="1" stop-color="#5fce02"/>
+  </radialGradient>
+  <radialGradient id="bud" cx=".35" cy=".23" r=".8"><stop stop-color="#d6ff50"/><stop offset=".55" stop-color="#6dc304"/><stop offset="1" stop-color="#136611"/></radialGradient>
+  <linearGradient id="stem" x2="0" y2="1"><stop stop-color="#1a7018"/><stop offset=".43" stop-color="#52ad08"/><stop offset="1" stop-color="#11580e"/></linearGradient>
+  <linearGradient id="rim" x2=".92" y2=".19"><stop stop-color="#ff8ab1"/><stop offset=".65" stop-color="#ffc1aa"/><stop offset="1" stop-color="#ff80ae"/></linearGradient>
+  <path id="cherry" d="M0-23C-13-31-28-19-28-2C-28 14-16 27 0 27C16 27 28 14 28-2C28-19 14-31 0-23Z"/>
+  <clipPath id="clip"><use href="#cherry"/></clipPath>
+  <g id="glaze">
+   <ellipse cy="-19" rx="12" ry="6.4" fill="url(#hollow)"/>
+   <path d="M-10-20Q-3-13 10-19Q1-11-10-20" fill="#ff99bd" opacity=".8"/>
+   <path d="M-25 1Q-25-20-10-22Q-20-19-22-7Z" fill="#ffe0e9" opacity=".64"/>
+   <path d="M-23 7C-16 24 8 31 22 10C14 28-15 33-23 7" fill="url(#rim)" opacity=".88"/>
+   <path d="M22-15Q28-8 24 4Q24-7 22-15" fill="#ffd5dc" opacity=".84"/>
+   <ellipse cx="-15.1" cy="-11.8" rx="6.15" ry="3.6" transform="rotate(-39 -15.1 -11.8)" fill="#fff"/>
+   <circle cx="-7" cy="-8.8" r="2" fill="#fff" opacity=".91"/>
+   <path d="M11 20Q15 16 18 15Q17 18 11 20" fill="#ffecd8"/>
+  </g>
+  <path id="twigs" d="M35 61C37 42 46 23 56 13C65 21 74 33 76 48"/>
+ </defs>
+ <g transform="translate(32 78) rotate(9)">
+  <use href="#cherry" fill="url(#rose)" stroke="#ce1053" stroke-width="1.3"/>
+  <use href="#glaze"/>
+  <g clip-path="url(#clip)"><ellipse cx="32" cy="-14" rx="22" ry="36" fill="url(#shade)"/></g>
+ </g>
+ <g transform="translate(79 66) rotate(-9)">
+  <use href="#cherry" fill="url(#berry)" stroke="#c50c49" stroke-width="1.3"/>
+  <use href="#glaze"/>
+ </g>
+ <g fill="none" stroke-linejoin="round">
+  <use href="#twigs" stroke="#115612" stroke-width="8"/>
+  <use href="#twigs" stroke="url(#stem)" stroke-width="6.4"/>
+  <path d="M34.5 55Q38 32 53 15M58 17Q70 30 73 43" stroke="#b6ef3c" stroke-width="1.75" stroke-linecap="round"/>
+ </g>
+ <path d="M53 14C42-2 21 3 7 19C23 31 44 32 53 14Z" fill="url(#leaf)" stroke="#208510" stroke-width="1.5"/>
+ <path d="M51 14Q35 10 12 18Q36 13 49 18Z" fill="#eaff61" opacity=".88"/>
+ <path d="M17 21Q32 31 46 19Q34 26 17 21" fill="#b2f324" opacity=".82"/>
+ <path d="M22 12Q28 6 36 8Q31 11 22 12" fill="#fff"/>
+ <path d="M55 14L61 6" stroke="#156015" stroke-width="8.3" stroke-linecap="round"/>
+ <path d="M54 13L60 5" stroke="#81cc15" stroke-width="3.8" stroke-linecap="round"/>
+ <circle cx="54.8" cy="13.8" r="6" fill="url(#bud)" stroke="#286d0d" stroke-width="1.2"/>
+ <ellipse cx="53.3" cy="11.8" rx="2.15" ry="1.25" fill="#fff" transform="rotate(-25 53.3 11.8)"/>
+</svg>

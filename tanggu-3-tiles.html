@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>탱구3타일 · Tanggu 3 Tiles | Studio Sosim</title>
+  <meta name="description" content="탱구와 함께 같은 그림 세 장을 맞추는 타일 퍼즐. 타일 맞추기를 연습하고 하트, 별, 스테이지에 대해 알아보세요.">
+  <meta name="theme-color" content="#eef9ff">
+  <link rel="canonical" href="https://studiososim.github.io/tanggu-3-tiles.html">
+  <link rel="icon" type="image/png" href="assets/tanggu-3-tiles/icon.png">
+  <meta property="og:title" content="탱구3타일 · Tanggu 3 Tiles | Studio Sosim">
+  <meta property="og:description" content="탱구와 함께 같은 그림 세 장을 맞추는 타일 퍼즐. 타일 맞추기를 연습하고 하트, 별, 스테이지에 대해 알아보세요.">
+  <meta property="og:image" content="https://studiososim.github.io/assets/tanggu-3-tiles/icon.png">
+  <meta property="og:url" content="https://studiososim.github.io/tanggu-3-tiles.html">
+  <meta property="og:type" content="website">
+  <link rel="preload" href="assets/fonts/NotoSansKR-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/tanggu-3-tiles/site.css">
+  <script src="assets/tanggu-3-tiles/site.js"></script>
+</head>
+<body class="landing">
+  <a href="#main" class="skip"><span class="ko" lang="ko">본문으로 이동</span><span class="en" lang="en">Skip to content</span></a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./"><img width="40" height="40" src="assets/tanggu-3-tiles/icon.png" alt="">Studio Sosim</a>
+      <nav aria-label="메뉴 · Navigation">
+        <a href="#practice"><span class="ko" lang="ko">게임 방법</span><span class="en" lang="en">How to play</span></a>
+        <a href="tanggu-3-tiles.html#support"><span class="ko" lang="ko">고객지원</span><span class="en" lang="en">Support</span></a>
+        <a href="tanggu-3-tiles-privacy.html" ><span class="ko" lang="ko">개인정보처리방침</span><span class="en" lang="en">Privacy</span></a>
+      </nav>
+      <a class="language" href="?lang=en" hreflang="en" lang="en">English</a>
+    </div>
+  </header>
+  <main id="main">
+    <div class="sky">
+      <section class="intro wrap">
+        <div class="lead">
+          <p class="kicker"><i></i> iOS · Android　<span class="ko">개발 테스트 중</span><span class="en">In testing</span></p>
+          <h1><span class="ko">탱구<em>3</em>타일</span><span class="en">Tanggu <em>3</em> Tiles</span></h1>
+          <p class="catch ko">같은 그림 세 장을 모으면, <br>아래에 숨은 타일이 짠!</p>
+          <p class="catch en">Match three pictures.<br>Uncover the tiles beneath.</p>
+          <p class="copy ko">체리와 망고, 다음엔 어떤 그림이 나올까요?<br>탱구와 함께 정원에서 즐기는 타일 퍼즐이에요.</p>
+          <p class="copy en">Cherries, mangoes… what will you find next? Join Tanggu for a picnic and a tile puzzle in the garden.</p>
+          <div class="buttons"><a class="primary" href="#practice"><span class="ko">타일 맞춰 보기</span><span class="en">Try a match</span><span aria-hidden="true">↓</span></a><a class="plain" href="#support"><span class="ko">고객지원</span><span class="en">Support</span></a></div>
+        </div>
+        <div class="art" aria-hidden="true">
+          <img src="assets/tanggu-3-tiles/home.png" alt="" width="360" height="800" class="shot home" fetchpriority="high">
+          <img src="assets/tanggu-3-tiles/board.png" alt="" width="360" height="800" class="shot board" fetchpriority="high">
+          <span class="glint g1"></span><span class="glint g2"></span><span class="glint g3"></span>
+        </div>
+      </section>
+    </div>
+    <section class="wrap section demo" id="practice">
+      <div>
+        <h2><span class="ko">일곱 칸이 차기 전에</span><span class="en">Before the tray fills up</span></h2>
+        <p class="ko">위에 다른 타일이 없는 밝은 타일부터 눌러 보세요. 보관함에 같은 그림이 세 장 모이면 사라져요. 순서가 달라도 괜찮아요.</p>
+        <p class="en">Pick a bright tile with nothing on top. Three matching tiles disappear from your seven-slot tray, even if you picked other tiles in between.</p>
+        <p class="ko">첫판은 36장으로 시작해요. 여기서는 체리와 망고 여섯 장으로 연습할 수 있어요.</p>
+        <p class="en">Your first stage starts with 36 tiles. Try a smaller round here with six cherries and mangoes.</p>
+      </div>
+      <div class="example" hidden>
+        <div class="example-title"><strong><span class="ko">연습판</span><span class="en">Practice</span></strong><button id="again" type="button"><span class="ko">다시 하기</span><span class="en">Reset</span></button></div>
+        <div class="picks"></div>
+        <div class="tray" role="list" aria-label="보관함 · Tray"></div>
+        <p id="message" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+    <section class="wrap section faq" id="support">
+      <div>
+        <h2><span class="ko">고객지원</span><span class="en">Support</span></h2>
+        <p class="ko">문제가 생긴 스테이지와 기기 종류를 적어 보내 주세요. 화면을 첨부할 때는 개인정보를 가려 주세요.</p>
+        <p class="en">Tell us your stage and device model. Hide any personal details in screenshots before sending them.</p>
+        <a class="mail" href="mailto:studiososim@gmail.com?subject=Tanggu%203%20Tiles">studiososim@gmail.com</a>
+        <p><a href="tanggu-3-tiles-privacy.html#delete"><span class="ko">기록 삭제 방법</span><span class="en">How to erase your data</span></a></p>
+      </div>
+      <div class="questions">
+        <details><summary><span class="ko">하트는 언제 다시 차나요?</span><span class="en">When do hearts refill?</span></summary><p class="ko">시작하거나 재도전할 때 하트 한 개를 써요. 30분마다 한 개씩 최대 다섯 개까지 차요. 광고를 볼 수 있을 때 하트 창에서 보상 광고를 끝까지 보면 하트 한 개를 받아요.</p><p class="en">Starting a stage or retrying costs one heart. You get one back every 30 minutes, up to five. When a rewarded ad is available, finish it in the Hearts menu to earn one heart.</p></details>
+        <details><summary><span class="ko">별은 어떻게 모으고 사용하나요?</span><span class="en">How do I earn and spend stars?</span></summary><p class="ko">되돌리기·힌트·섞기를 합쳐 두 번까지 쓰면 별 세 개, 세 번에서 다섯 번이면 두 개, 여섯 번부터는 한 개를 받아요. 메인에서 하트나 별을 누르면 별 30개를 15분 무제한 하트로 바꿀 수 있어요.</p><p class="en">Use Undo, Hint and Shuffle up to twice in total for three stars, three to five times for two stars, or six or more times for one star. Tap hearts or stars on the home screen to trade 30 stars for 15 minutes of unlimited hearts.</p></details>
+        <details><summary><span class="ko">지나온 스테이지에 다시 도전할 수 있나요?</span><span class="en">Can I replay earlier stages?</span></summary><p class="ko">지도를 옆으로 넘기면서 완료한 판을 골라 보세요. 최고 기록보다 더 받은 별만 추가돼요. 전에 두 개를 받았다면 세 개로 갱신할 때 한 개를 더 얻어요. 열 판마다 도전판을 깨면 새 그림이 등장해요.</p><p class="en">Swipe the map and choose a stage you cleared. Only improvements count. If your best was two stars, earning three adds one. Every tenth stage is a challenge that unlocks a new picture.</p></details>
+        <details><summary><span class="ko">게임을 다시 켜면 타일이 바뀌어요.</span><span class="en">Why did my board change?</span></summary><p class="ko">홈으로 나가거나 게임을 다시 열면 마지막 스테이지를 새로운 배치로 시작해요. 완료한 판과 별 기록은 기기에 남아요. 기기를 바꿔도 기록이 자동으로 옮겨지지는 않아요.</p><p class="en">Going home or reopening the app starts your last stage with a fresh layout. Cleared stages and stars stay on this device. Progress does not sync to a new device.</p></details>
+        <details><summary><span class="ko">인터넷 없이도 플레이할 수 있나요?</span><span class="en">Can I play offline?</span></summary><p class="ko">기본 퍼즐은 오프라인에서도 플레이할 수 있어요. 광고로 하트를 받으려면 네트워크 연결과 광고 제공이 필요해요. 광고를 보지 않아도 하트는 시간에 따라 충전돼요.</p><p class="en">The puzzle works offline. Rewarded ads require a connection and ad availability. Hearts refill over time even if you skip ads.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div class="footnav">
+      <a href="./">Studio Sosim</a>
+      <a href="tanggu-3-tiles.html#support"><span class="ko" lang="ko">고객지원</span><span class="en" lang="en">Support</span></a>
+      <a href="tanggu-3-tiles-privacy.html"><span class="ko" lang="ko">개인정보처리방침</span><span class="en" lang="en">Privacy policy</span></a>
+      <a href="assets/fonts/OFL-NotoSansKR.txt"><span class="ko" lang="ko">글꼴 라이선스</span><span class="en" lang="en">Font license</span></a>
+    </div>
+    <p><span class="ko" lang="ko">게임 개발과 일부 그림 제작에 AI를 활용했습니다. 게임 중에는 AI 서비스를 사용하지 않습니다.</span><span class="en" lang="en">AI assisted development and some artwork. No AI service runs during gameplay.</span></p>
+    <p>© 2026 Studio Sosim · Noto Sans KR · SIL Open Font License 1.1</p>
+  </footer>
+</body>
+</html>
