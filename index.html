@@ -112,6 +112,40 @@
 
     .app-card p { margin: .45rem 0; }
 
+    #tanggubeginner {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 116px minmax(0, 1fr);
+      gap: 12px 25px;
+      align-items: center;
+      background: linear-gradient(112deg, #fffdf6 35%, #e6f7ff);
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    #tanggubeginner img { width: 100%; height: auto; border-radius: 23%; box-shadow: 0 5px 10px #12395822; }
+    #tanggubeginner h2 { margin: 0; line-height: 1.4; }
+    #tanggubeginner h2 span { display: block; font-size: .98rem; color: #356579; }
+    #tanggubeginner p { margin: .28rem 0 0; }
+    #tanggubeginner .status { font-size: .92rem; font-weight: 700; color: #2f626e; }
+    #tanggubeginner .app-actions { margin: 0; grid-column: 2; }
+    #tanggubeginner .app-actions a { gap: .35rem; line-height: 1.4; justify-content: center; }
+    #tanggubeginner .app-actions a:first-child { background: #ffdf79; }
+    #tanggubeginner .app-actions span { font-size: .87rem; }
+    @media (min-width: 641px) {
+      #tanggubeginner img { grid-row: 1 / 3; }
+    }
+    @media (max-width: 640px) {
+      #tanggubeginner { grid-template-columns: 64px minmax(0, 1fr); column-gap: 14px; padding: 20px 16px; }
+      #tanggubeginner .summary { display: contents; }
+      #tanggubeginner h2 { font-size: 1.22rem; }
+      #tanggubeginner h2 span { font-size: .91rem; }
+      #tanggubeginner p, #tanggubeginner .app-actions { grid-column: 1/-1; margin: 0; }
+      #tanggubeginner .status span { display: block; }
+      #tanggubeginner .app-actions { display: grid; grid-template-columns: 4fr 5fr; gap: 7px; }
+      #tanggubeginner .app-actions a { font-size: .94rem; padding: 8px 4px; flex-direction: column; gap: 2px; border-radius: 18px; }
+      #tanggubeginner .app-actions span { font-size: .78rem; }
+    }
+
     #tanggu-3-tiles {
       grid-column: 1 / -1;
       background: linear-gradient(110deg, #fffdf6 42%, #e2f6ff);
@@ -351,6 +385,20 @@
 
     <section aria-label="Studio Sosim 앱">
       <div class="app-directory">
+        <section class="app-card" id="tanggubeginner" aria-labelledby="tanggubeginner-title" lang="ko">
+          <img src="assets/tanggubeginner/icon.png" alt="" width="116" height="116">
+          <div class="summary">
+            <h2 id="tanggubeginner-title">탱구 초보영어문법 <span lang="en">Tanggu Beginner Grammar</span></h2>
+            <p>일상에서 쓰는 짧은 영어 한 문장으로 주어와 동사, 조동사를 익혀요. 한글 발음 힌트와 낱말 풀이로 읽고, 능동태와 수동태의 차이도 알아보세요.</p>
+            <p lang="en">Learn grammar one everyday phrase at a time, with Korean meanings and pronunciation hints.</p>
+            <p class="status">App Store · Google Play 등록 준비 중 <span lang="en">/ Preparing both store listings</span></p>
+          </div>
+          <div class="app-actions">
+            <a href="tanggubeginner-privacy.html#support">고객지원 <span lang="en">Support</span></a>
+            <a href="tanggubeginner-privacy.html">개인정보처리방침 <span lang="en">Privacy Policy</span></a>
+          </div>
+        </section>
+
         <section class="app-card" id="tanggu-3-tiles" aria-labelledby="tanggu-3-tiles-title" lang="ko">
           <img src="assets/tanggu-3-tiles/icon.png" alt="" width="116" height="116">
           <div class="tile-summary">
