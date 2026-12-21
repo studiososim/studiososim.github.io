@@ -1,79 +1,221 @@
 <!doctype html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light">
-  <meta name="description" content="Tanggu Gempop privacy policy and account deletion information">
-  <title>Tanggu Gempop - Privacy Policy</title>
+  <title>탱구 젬팝 · 개인정보처리방침 및 계정 삭제 | Tanggu Gempop</title>
+  <meta name="description" content="탱구 젬팝 지원, 광고와 구독, 개인정보처리방침 및 계정 삭제 안내. Tanggu Gempop support, privacy policy and account deletion.">
+  <link rel="canonical" href="https://studiososim.github.io/tanggu-gem-pop.html">
   <style>
-    @font-face{font-family:"Studio Sosim Noto Sans KR";src:url("assets/fonts/NotoSansKR-Variable.ttf") format("truetype");font-style:normal;font-weight:100 900;font-display:swap}:root{--blue:#174da8;--sky:#55b6e9;--paper:#fff;--ink:#173958;--line:#bddff3;--pink:#ff5c7a}
-    *{box-sizing:border-box} body{margin:0;font-family:"Studio Sosim Noto Sans KR";line-height:1.65;color:var(--ink);background:linear-gradient(180deg,var(--blue),var(--sky));}
-    main{width:min(920px,calc(100% - 28px));margin:auto;padding:max(24px,env(safe-area-inset-top)) 0 max(36px,env(safe-area-inset-bottom))}
-    header{text-align:center;color:white;padding:12px 8px 22px} header h1{margin:0;font-size:clamp(2rem,7vw,3.5rem)} header p{margin:.35rem 0 0;font-weight:700}
-    article{background:rgba(255,255,255,.97);border-radius:28px;box-shadow:0 18px 50px #082d6955;overflow:hidden}
-    nav{display:flex;gap:10px;justify-content:center;padding:16px;background:#eef8ff;border-bottom:1px solid var(--line)}
-    button{border:2px solid var(--blue);border-radius:999px;background:white;color:var(--ink);padding:9px 18px;font:inherit;font-weight:800;cursor:pointer} button[aria-pressed="true"]{background:#ffde66}
-    section{display:none;padding:clamp(22px,5vw,48px)} section.active{display:block} h2{color:var(--blue);margin:2rem 0 .5rem} h2:first-of-type{margin-top:1rem} .effective{text-align:center;font-weight:700;color:#567}
-    .notice{background:#fff3d5;border:1px solid #f1cf79;border-radius:16px;padding:14px 16px}.danger{background:#fff0f3;border-color:#ffb2c0} a{color:#075da8;font-weight:700} footer{text-align:center;color:white;padding:18px}
-    @media(max-width:540px){nav{flex-wrap:wrap}button{flex:1 1 28%;padding-inline:8px}section{padding:24px 19px}}
+    @font-face{font-family:Sosim;src:url("assets/fonts/NotoSansKR-Variable.ttf") format("truetype");font-style:normal;font-weight:100 900;font-display:swap}
+    *{box-sizing:border-box}
+    html{background:#edf7ff;color:#173958;font-family:Sosim,sans-serif;line-height:1.72;overflow-wrap:anywhere}
+    html:lang(ko){word-break:keep-all}
+    body{margin:0;background:linear-gradient(165deg,#093d91 0,#1260b5 260px,#edf7ff 580px) no-repeat}
+    main{margin:auto;width:min(850px,100%);padding:max(18px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(30px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+    a{color:#07519b;text-underline-offset:.22em;font-weight:720}
+    a:focus-visible,summary:focus-visible{outline:3px solid #f58420;outline-offset:4px}
+    header,nav,.links,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+    header{justify-content:space-between;padding:0 6px 18px}
+    header>a{color:#fff;text-decoration:none;font-weight:900}
+    nav{gap:4px;border-radius:25px;padding:3px;background:#fff}
+    nav a,.actions a,.links a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.45rem .92rem;border-radius:24px;background:#e5f3ff;text-decoration:none;font-size:.94rem;line-height:1.4}
+    nav a{background:#fff}
+    nav a[aria-current="true"]{background:#ffdc68;color:#2c3547}
+    article{background:white;border-radius:26px;box-shadow:0 10px 28px #123f7924;padding:clamp(18px,5vw,48px)}
+    h1,h2,h3{line-height:1.35;color:#103b76;letter-spacing:-.024em;margin:0}
+    h1{font-weight:900;font-size:clamp(1.85rem,6vw,2.65rem)}
+    h2{margin-top:2rem;font-weight:840;font-size:clamp(1.35rem,3.6vw,1.75rem)}
+    h3{font-weight:780;font-size:1.13rem;margin-top:1.4rem}
+    p{margin:.5rem 0 .95rem}
+    ul,ol{padding-inline-start:1.4rem}
+    li+li{margin-top:.4rem}
+    .links{margin-top:1rem}
+    .links a{background:#154c9c;color:#fff}
+    .actions{margin:1.25rem 0;gap:7px}
+    .actions a{box-shadow:inset 0 0 0 1px #c8e1f8}
+    .plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:15px 0}
+    .plans div{border:1px solid #afdbfc;background:#f0f9ff;border-radius:16px;padding:16px}
+    .plans div+div{background:#f8f3ff;border-color:#d7caff}
+    .plans strong,.plans b{display:block}
+    .plans b{font-size:1.22rem;color:#164b93}
+    .note{background:#fff6db;border-left:4px solid #eab13c;padding:12px 16px;border-radius:0 12px 12px 0}
+    [id]{scroll-margin-top:16px}
+    .policy{border-top:1px solid #d2e4f0;padding-top:1.9rem}
+    .revision,footer{font-size:.92rem;color:#49647c}
+    .remove{margin-top:1.8rem;padding:18px;background:#fff3f6;border:1px solid #ffccda;border-radius:16px}
+    .remove h2{margin:0;color:#922443}
+    .remove a{display:inline-flex;align-items:center;min-height:44px}
+    .remove p:last-child{margin-bottom:0}
+    footer{text-align:center;padding:1rem .3rem}
+    @media(max-width:520px){.plans{grid-template-columns:1fr}.actions a,.links a{padding-inline:.77rem}header{gap:5px}nav a{padding-inline:.72rem}}
   </style>
 </head>
 <body>
 <main>
-  <header><h1>Tanggu Gempop</h1><p>Privacy &amp; Account Deletion · Studio Sosim</p></header>
-  <article>
-    <nav aria-label="Language"><button data-lang="en" aria-pressed="true">English</button><button data-lang="ko" aria-pressed="false">한국어</button><button data-lang="ja" aria-pressed="false">日本語</button></nav>
-    <section id="en" class="active" lang="en">
-<h2>iOS 1.0.1 and Android 1.0.1: advertising and rewards</h2><p class="notice">Effective for iOS 1.0.1 and Android 1.0.1 (build 90): this version includes Google AdMob and the Google User Messaging Platform (UMP). Banner ads appear during gameplay. Players may choose rewarded ads for hearts, hammers, or continuing a run. The older no-ad statements below apply only to earlier versions and Android versions before 1.0.1.</p><p>Google may process IP-derived approximate location, device or app identifiers, ad impressions and interactions, product interactions, crash reports, performance information, and other diagnostics to deliver and measure ads, prevent fraud, and maintain service quality. Approximate location, identifiers, and interaction data may be linked to a device. Android uses the Google advertising SDK and may process the Android advertising identifier according to device settings and consent choices. The iOS app does not request IDFA access or App Tracking Transparency authorization in this release. Consent choices are presented where required through UMP; available privacy choices can be reopened in Settings. Ad partners may process data outside your country and retain it under their policies. See <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads">Google advertising information</a>.</p><p>Hearts, recharge timestamps, hammer inventory, reward receipts, records, and settings are stored on the device. An unfinished run is discarded when leaving and re-entering the game. Each new run starts from the beginning. There are no in-app purchases. This release supports Korean and English.</p>
-<h2>Android 0.5.2 (53): optional online rankings</h2><p class="notice">This version is intended for users aged 16 and older. It does not request, store or transmit a birth date or birth year. Both puzzle modes are available locally. Before online features are first enabled, the app explains that the generated player ID, nickname, Classic best score and operational/security connection logs are processed through our Supabase service. Choose Agree and View Rankings to enable this optional feature; email login remains optional. Closing the notice keeps server communication disabled. The online choice is stored on the device. An earlier skipped birth-year screen no longer blocks access to this notice. The Android 0.5.1 restrictions below describe that older version only. Account deletion and contact instructions below remain available.</p>
-<h2>Android 0.5.1 (52): local play and children</h2><p class="notice">Before the age check, for children and other users under 18, and when no birth year is provided, this version blocks all app server requests. Both puzzle modes remain available locally. Email login, online rankings, nickname uploads and external links are unavailable in local play. Birth year is checked on the device, then discarded; only a local/online eligibility flag is stored locally. Because only a birth year is entered, online access is enabled conservatively starting in the calendar year after the 18th birthday. The account and server processing described below applies only to eligible online users in this version. Earlier Android versions and iOS retain the behavior described below. Existing server records are not automatically deleted by upgrading; a parent or user may request deletion at studiososim@gmail.com.</p>
-      <h1>Privacy Policy</h1><p class="effective">Effective: September 4, 2026</p>
-      <p>Studio Sosim ("we") respects the privacy of Tanggu Gempop users. This policy explains what the app processes and the choices available to users.</p>
-      <h2>1. Information we process</h2><ul><li>If you choose passwordless email-link login: email address, Supabase user ID, nickname, Classic best score, ranking, and update time. We do not collect or store a password.</li><li>If you play as a guest: a random anonymous identifier, nickname, and Classic best score.</li><li>If you choose Game Center on iOS: the app-specific Game Center player identifier, verification information, and connection status.</li><li>We do not ask you to enter a phone number, postal address, contacts, photos, or precise location.</li></ul>
-      <h2>2. On-device information</h2><p>The board, current score, best records, combo, hearts and recharge time, language, sounds, theme, and settings are stored on the device. Advance Mode starts at Stage 1 for each attempt; its progress and scores stay on the device and are not included in online rankings.</p>
-      <h2>3. Accounts, Supabase, and rankings</h2><p>Supabase provides automatic guest authentication, passwordless email-link login, Game Center account linking, the Classic leaderboard, and account deletion. Email login is completed by opening the Studio Sosim webpage from the verification email and tapping “Open Tanggu Gempop.” Connecting email or Game Center merges the current guest nickname and Classic best score into that account and keeps the higher score. The login session remains on the device until the user explicitly signs out or deletes the account. Signing out affects only this game and creates a fresh guest. Tanggu Gempop accounts are separate from accounts for other Studio Sosim games.</p><p>Supabase may process IP address, device/app information, access logs, and security or diagnostic information as a service provider. Data may be processed outside your country.</p>
-      <h2>4. Advertising, payments, and tracking</h2><p class="notice">This version contains no advertising SDK, shows no advertisements, has no in-app purchases, and does not use data to track users across other companies' apps or websites.</p>
-      <h2>5. Purposes and retention</h2><p>Information is used for app functionality, account security, fraud prevention, Classic score submission, live rankings, data synchronization, troubleshooting, and service stability. Server data is retained while the account exists. Local data generally remains until the app is removed, subject to device backup settings. We do not sell personal information.</p>
-      <h2>6. Account deletion</h2><p class="notice danger">In Settings, choose Delete Account to permanently delete the Tanggu Gempop account, email account where applicable, nickname, Classic score, ranking record, stored progress, and Game Center link. Deletion cannot be undone.</p><p>For assistance, email <a href="mailto:studiososim@gmail.com">studiososim@gmail.com</a>. We may request minimal information needed to verify the request.</p>
-      <h2>7. Children, security, and rights</h2><p>The app does not ask users to enter a real name, phone number, address, contacts, photos, or precise location. Parents or guardians should supervise children's account choices. We use HTTPS, access controls, and data minimization. Users start as a guest automatically and may change their nickname, use passwordless email-link login or Game Center, sign out, or delete their account in the app.</p>
-      <h2>8. Services, AI-assisted graphics, and contact</h2><p>Supabase is used for authentication and the Classic leaderboard. Apple Game Center is optional on iOS. Tanggu is an original Studio Sosim character. Some graphics were created or refined with AI-assisted tools and then selected and edited by Studio Sosim. Open-source and font notices are available inside the app.</p><p>Developer: Studio Sosim<br>Email: <a href="mailto:studiososim@gmail.com">studiososim@gmail.com</a><br><a href="https://supabase.com/privacy">Supabase Privacy Policy</a> · <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></p>
-    </section>
-    <section id="ko" lang="ko">
-<h2>iOS 1.0.1 및 Android 1.0.1: 광고와 보상</h2><p class="notice">iOS 1.0.1 및 Android 1.0.1(빌드 90)부터 적용: 이 버전에는 Google AdMob 및 Google 사용자 메시지 플랫폼(UMP)이 포함됩니다. 배너 광고는 게임 플레이 중 표시되며, 이용자가 선택한 보상형 광고를 통해 하트·망치·이어하기를 제공합니다. 아래의 광고 없음 설명은 이전 버전 및 Android 1.0.1 이전 버전에만 적용됩니다.</p><p>Google은 광고 제공·성과 측정·부정행위 방지·서비스 품질 관리를 위해 IP 주소에서 추정한 대략적인 위치, 기기 또는 앱 식별자, 광고 노출·상호작용, 제품 상호작용, 충돌 기록, 성능 및 기타 진단 정보를 처리할 수 있습니다. 대략적인 위치·식별자·상호작용 정보는 기기와 연결될 수 있습니다. Android에서는 기기 설정과 동의 선택에 따라 Android 광고 식별자가 처리될 수 있습니다. iOS 버전은 IDFA 접근이나 앱 추적 투명성 권한을 요청하지 않습니다. 필요한 지역에서는 UMP로 동의 선택을 안내하고, 이용 가능한 개인정보 선택은 설정에서 다시 열 수 있습니다. 광고 서비스 제공자는 해외에서 데이터를 처리할 수 있으며 해당 서비스의 정책에 따라 보관합니다. <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a> 및 <a href="https://policies.google.com/technologies/ads?hl=ko">Google 광고 안내</a>를 참고하세요.</p><p>하트·충전 시간·망치 수량·보상 수령 기록·최고 기록·설정은 기기에 저장합니다. 게임을 나갔다 다시 들어오면 진행 중인 판은 폐기되고 처음부터 시작합니다. 앱 내 구매는 없으며 한국어와 영어를 지원합니다.</p>
-<h2>Android 0.5.2 (53): 선택형 온라인 순위</h2><p class="notice">이 버전의 대상 이용자는 만 16세 이상입니다. 생년월일이나 출생연도를 입력받거나 저장·전송하지 않습니다. 두 퍼즐 모드는 기기에서 플레이할 수 있습니다. 온라인 기능을 처음 켜기 전에 자동 생성된 플레이어 ID, 닉네임, 클래식 최고 점수와 운영·보안용 접속 기록이 Supabase 서비스를 통해 처리됨을 안내합니다. ‘동의하고 순위 보기’를 선택하면 온라인 기능이 활성화되며 이메일 로그인은 선택 사항입니다. 안내 창을 닫으면 서버 통신은 꺼진 상태로 유지됩니다. 온라인 이용 여부는 기기에 저장합니다. 이전 버전에서 출생연도 입력을 건너뛰었더라도 온라인 순위 안내를 다시 열 수 있습니다. 아래 Android 0.5.1 제한 설명은 해당 구버전에만 적용됩니다. 아래 계정 삭제·문의 방법은 계속 이용할 수 있습니다.</p>
-<h2>Android 0.5.1 (52): 어린이와 기기 내 플레이</h2><p class="notice">연령 확인 전, 어린이를 포함한 만 18세 미만 이용자, 출생연도를 입력하지 않은 이용자는 앱의 모든 서버 요청이 차단됩니다. 두 퍼즐 모드는 기기에서 이용할 수 있습니다. 기기 내 플레이에서는 이메일 로그인, 온라인 순위, 닉네임 전송과 외부 링크를 이용할 수 없습니다. 출생연도는 기기에서 확인 후 폐기하며, 기기/온라인 이용 여부만 기기에 저장합니다. 출생연도만 확인하므로 온라인 기능은 보수적으로 만 18세가 되는 해의 다음 해부터 허용합니다. 이 버전에서 아래 계정·서버 처리 내용은 온라인 이용 가능자에게만 적용됩니다. 이전 Android 버전과 iOS에는 아래 기존 설명이 적용됩니다. 업데이트만으로 기존 서버 기록이 삭제되지는 않으며, 보호자나 이용자는 studiososim@gmail.com으로 삭제를 요청할 수 있습니다.</p>
-      <h1>개인정보처리방침</h1><p class="effective">시행일: 2026년 9월 4일</p>
-      <p>Studio Sosim(이하 “운영자”)은 탱구 젬팝 이용자의 개인정보를 중요하게 생각합니다.</p>
-      <h2>1. 처리하는 정보</h2><ul><li>비밀번호 없는 이메일 링크 로그인 선택 시: 이메일 주소, Supabase 이용자 식별자, 닉네임, 클래식 최고 점수·순위와 갱신 시각. 비밀번호는 수집하거나 저장하지 않습니다.</li><li>게스트 이용 시: 무작위 익명 식별자, 닉네임과 클래식 최고 점수</li><li>iOS Game Center 선택 시: 앱별 Game Center 플레이어 식별자, 검증 정보와 연결 상태</li><li>전화번호, 주소, 연락처, 사진 또는 정확한 위치는 직접 입력받지 않습니다.</li></ul>
-      <h2>2. 기기 저장 정보</h2><p>게임판, 현재 점수, 최고 기록, 콤보, 하트와 충전 시각, 언어, 소리, 테마와 설정은 기기에 저장됩니다. 어드밴스는 매번 스테이지 1부터 시작하며 진행과 점수는 기기에만 저장되고 온라인 순위에 포함되지 않습니다.</p>
-      <h2>3. 계정·Supabase·순위</h2><p>Supabase는 자동 게스트 인증, 비밀번호 없는 이메일 링크 로그인, Game Center 연결, 클래식 순위와 계정 삭제에 사용됩니다. 이메일 인증 링크로 Studio Sosim 웹페이지를 연 뒤 ‘탱구 젬팝 열기’를 누르면 로그인이 완료됩니다. 이메일 또는 Game Center를 연결하면 현재 게스트 닉네임과 클래식 최고 점수를 계정에 병합하고 더 높은 점수를 유지합니다. 로그인 세션은 직접 로그아웃하거나 계정을 삭제할 때까지 유지됩니다. 로그아웃은 이 게임에만 적용되며 새 게스트로 전환됩니다. 젬팝 계정은 다른 Studio Sosim 게임 계정과 통합되지 않습니다.</p><p>서비스 제공자는 IP 주소, 기기·앱 정보, 접속 기록과 보안·진단 정보를 처리할 수 있고 정보는 국외에서 처리될 수 있습니다.</p>
-      <h2>4. 광고·결제·추적</h2><p class="notice">현재 버전에는 광고 SDK, 광고와 앱 내 결제가 없으며 다른 회사의 앱이나 웹사이트를 가로질러 이용자를 추적하지 않습니다.</p>
-      <h2>5. 이용 목적과 보관</h2><p>앱 기능, 계정 보안, 부정 이용 방지, 클래식 점수 등록, 실시간 순위, 동기화와 안정성 향상에 사용합니다. 서버 정보는 계정 유지 기간 동안 보관합니다. 운영자는 개인정보를 판매하지 않습니다.</p>
-      <h2>6. 계정 삭제</h2><p class="notice danger">설정의 ‘계정 삭제’를 실행하면 탱구 젬팝 계정, 해당하는 경우 이메일 계정, 닉네임, 클래식 점수·순위, 저장된 진행 기록과 Game Center 연결이 영구 삭제되며 복구할 수 없습니다.</p><p>도움이 필요하면 <a href="mailto:studiososim@gmail.com">studiososim@gmail.com</a>으로 문의해 주세요.</p>
-      <h2>7. 아동·보안·이용자 권리</h2><p>앱은 실명, 전화번호, 주소, 연락처, 사진 또는 정확한 위치 입력을 요구하지 않습니다. 아동의 계정 선택은 보호자가 지도해 주세요. HTTPS, 접근 제어와 정보 최소화를 적용합니다. 이용자는 자동 게스트 이용, 닉네임 수정, 비밀번호 없는 이메일 링크 또는 Game Center 로그인, 로그아웃과 계정 삭제를 선택할 수 있습니다.</p>
-      <h2>8. 서비스·AI 보조 그래픽·문의</h2><p>Supabase는 인증과 클래식 순위에, Apple Game Center는 iOS 선택 로그인에 사용됩니다. 탱구는 Studio Sosim의 원작 캐릭터이며 일부 그래픽은 AI 보조 도구로 생성·보정한 뒤 운영자가 선택·편집했습니다. 오픈소스와 글꼴 고지는 앱 안에서 확인할 수 있습니다.</p><p>운영자: Studio Sosim<br>이메일: <a href="mailto:studiososim@gmail.com">studiososim@gmail.com</a><br><a href="https://supabase.com/privacy">Supabase 개인정보처리방침</a> · <a href="https://www.apple.com/kr/legal/privacy/">Apple 개인정보처리방침</a></p>
-    </section>
-    <section id="ja" lang="ja">
-<h2>Android 0.5.2 (53)：任意のオンラインランキング</h2><p class="notice">このバージョンは16歳以上を対象としています。生年月日や出生年の入力・保存・送信は行いません。2つのパズルモードは端末内で遊べます。オンライン機能を初めて有効にする前に、自動生成されたプレイヤーID、ニックネーム、クラシック最高スコア、運用・セキュリティ用の接続ログがSupabaseサービスで処理されることを案内します。同意してランキングを見るを選択すると有効になり、メールログインは任意です。案内を閉じるとサーバー通信は無効のままです。オンライン利用の選択は端末に保存します。旧バージョンで出生年を入力しなかった場合もランキングの案内を開けます。以下のAndroid 0.5.1の制限は旧バージョンのみに適用されます。アカウント削除とお問い合わせの方法は引き続き利用できます。</p>
-<h2>Android 0.5.1 (52)：子どもと端末内プレイ</h2><p class="notice">年齢確認前、18歳未満、または出生年を入力しない場合、アプリのすべてのサーバー通信を停止します。2つのパズルモードは端末内で遊べます。端末内プレイではメールログイン、オンラインランキング、ニックネーム送信、外部リンクは利用できません。出生年は端末内で確認後に破棄し、オンライン利用可否のみ端末に保存します。出生年のみの確認のため、オンライン機能は18歳になる年の翌年から利用できます。このバージョンでは、以下のアカウント・サーバー処理はオンライン利用可能なユーザーのみに適用します。旧Android版とiOSには従来の説明が適用されます。更新だけでは既存のサーバー記録は削除されません。保護者・利用者は studiososim@gmail.com に削除を依頼できます。</p>
-      <h1>プライバシーポリシー</h1><p class="effective">施行日：2026年9月4日</p>
-      <p>Studio Sosim（以下「当社」）は、Tanggu Gempop利用者のプライバシーを尊重します。</p>
-      <h2>1. 処理する情報</h2><ul><li>パスワード不要のメールリンクログイン利用時：メールアドレス、SupabaseユーザーID、ニックネーム、クラシック最高スコア・ランキング・更新日時。パスワードは収集・保存しません。</li><li>ゲスト利用時：ランダムな匿名ID、ニックネーム、クラシック最高スコア</li><li>iOS Game Center利用時：アプリ固有のGame CenterプレイヤーID、検証情報、連携状態</li><li>電話番号、住所、連絡先、写真、正確な位置情報の入力は求めません。</li></ul>
-      <h2>2. 端末内データ</h2><p>ボード、現在スコア、記録、コンボ、ハートと回復時刻、言語、サウンド、テーマ、設定は端末に保存されます。アドバンスは毎回ステージ1から始まり、進行とスコアは端末のみに保存されオンラインランキングには含まれません。</p>
-      <h2>3. アカウント・Supabase・ランキング</h2><p>Supabaseは自動ゲスト認証、パスワード不要のメールリンクログイン、Game Center連携、クラシックランキング、アカウント削除に使用します。認証メールからStudio Sosimのウェブページを開き、「Tanggu Gempopを開く」を押すとログインが完了します。メールまたはGame Centerを連携すると、現在のゲストのニックネームとクラシック最高スコアをアカウントへ統合し、高い方を保持します。ログイン状態は明示的なログアウトまたは削除まで保持されます。ログアウトは本ゲームだけに適用され、新しいゲストになります。本アカウントは他のStudio Sosimゲームとは統合されません。</p>
-      <h2>4. 広告・課金・トラッキング</h2><p class="notice">現バージョンには広告SDK、広告、アプリ内課金はなく、他社のアプリやWebサイトを横断するトラッキングを行いません。</p>
-      <h2>5. 利用目的と保存期間</h2><p>アプリ機能、アカウント保護、不正防止、クラシックスコア登録、ライブランキング、同期、安定性向上に利用します。サーバーデータはアカウント存続中に保存されます。当社は個人情報を販売しません。</p>
-      <h2>6. アカウント削除</h2><p class="notice danger">設定の「アカウント削除」から、Tanggu Gempopアカウント、該当するメールアカウント、ニックネーム、クラシックスコア・ランキング、保存された進行データ、Game Center連携を完全に削除できます。元に戻すことはできません。</p>
-      <h2>7. お子様・安全・権利</h2><p>実名、電話番号、住所、連絡先、写真、正確な位置情報の入力は求めません。お子様のアカウント選択は保護者が監督してください。HTTPS、アクセス制御、データ最小化を採用します。自動ゲスト利用、ニックネーム変更、パスワード不要のメールリンクまたはGame Centerログイン、ログアウト、削除を選択できます。</p>
-      <h2>8. サービス・AI支援画像・連絡先</h2><p>Supabaseを認証とクラシックランキングに、Apple Game CenterをiOSの任意ログインに使用します。TangguはStudio Sosimのオリジナルキャラクターです。一部画像はAI支援ツールで作成・補正後、当社が選択・編集しました。</p><p>開発者：Studio Sosim<br>メール：<a href="mailto:studiososim@gmail.com">studiososim@gmail.com</a><br><a href="https://supabase.com/privacy">Supabase Privacy Policy</a> · <a href="https://www.apple.com/legal/privacy/jp/">Appleプライバシーポリシー</a></p>
-    </section>
+  <header>
+    <a href="/#tanggu-gem-pop">‹ Studio Sosim</a>
+    <nav aria-label="언어 선택 · Language">
+      <a lang="ko" href="#ko" data-lang="ko">한국어</a>
+      <a lang="en" href="#en" data-lang="en">English</a>
+    </nav>
+  </header>
+  <article id="ko" lang="ko">
+    <h1>탱구 젬팝</h1>
+    <p>8×8 게임판에 보석 블록을 놓고 가로줄과 세로줄을 완성하세요. 클래식에서는 최고 점수에 도전하고, 어드밴스에서는 혼자 스테이지를 클리어할 수 있어요.</p>
+    <div class="links">
+      <a href="https://apps.apple.com/kr/app/id6808045246">App Store</a>
+      <a href="https://play.google.com/store/apps/details?id=com.studiososim.tanggugempop">Google Play</a>
+      <a href="mailto:studiososim@gmail.com?subject=Tanggu%20Gempop">고객지원</a>
+    </div>
+    <div class="actions">
+      <a href="#ko-plans">광고와 구독</a>
+      <a href="#ko-privacy">개인정보처리방침</a>
+      <a href="#ko-delete">계정 삭제</a>
+    </div>
+
+    <h2 id="ko-plans">광고와 구독</h2>
+    <p><strong>현재 공개된 iOS 1.0.12와 Android 1.0.13</strong>에는 월 구독이 없습니다. 플레이 중 배너가 표시될 수 있고, 보상 광고를 선택하면 하트·망치 또는 이어하기 기회를 받을 수 있습니다.</p>
+    <p class="note"><strong>다음 iOS 업데이트에서 만나요.</strong> 아래 혜택은 iOS 1.0.13이 출시되고 해당 버전으로 업데이트한 뒤 이용할 수 있습니다. Android에는 적용되지 않습니다.</p>
+    <div class="plans">
+      <div><strong>무제한 하트</strong><b>월 US$4.99</b>한국 월 ₩7,700<br>광고 없이 무제한 하트</div>
+      <div><strong>무제한 하트와 망치</strong><b>월 US$5.99</b>한국 월 ₩9,900<br>광고 없이 무제한 하트와 망치</div>
+    </div>
+    <p>둘 중 하나만 선택할 수 있습니다. 결제 전 App Store에 표시되는 현지 가격을 확인하세요. 두 구독 모두 한 달마다 자동 갱신되며 Game Center 로그인 없이 구매·복원할 수 있습니다. 구독 창의 ‘구매 복원’에서 같은 Apple 계정의 구독을 확인하세요.</p>
+    <p>망치가 포함된 구독으로 올리면 바로 적용됩니다. 하트 전용으로 변경하면 다음 갱신일부터 적용됩니다. 해지하면 이미 결제한 기간까지 혜택이 유지됩니다. <a href="https://support.apple.com/ko-kr/118428">Apple 구독 관리 및 해지</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">이용약관</a></p>
+    <p>새 iOS 버전에서는 배너가 사라집니다. 구독 중에는 광고를 요청하거나 표시하지 않습니다. 구독하지 않아도 보상 광고를 선택하거나 건너뛸 수 있습니다. 출석 보상은 1~6일째 망치 1개씩, 7일째 망치 3개입니다. 7일째에는 시간제 무제한 플레이가 제공되지 않습니다.</p>
+
+    <h2 class="policy" id="ko-privacy">개인정보처리방침</h2>
+    <p class="revision">Studio Sosim · 2026년 12월 21일 개정</p>
+    <p>현재 공개본에 관한 안내는 개정일부터 적용됩니다. 새 iOS 버전의 광고·구독 관련 내용은 해당 버전을 사용하는 시점부터 적용됩니다. 이번 개정에서는 운영체제와 버전별 광고 서비스, 구독 확인, 출석 정보 및 계정 삭제 방법을 구분해 안내합니다.</p>
+    <h3>게임과 계정에 사용하는 정보</h3>
+    <ul>
+      <li>기기에 점수와 어드밴스 최고 단계, 하트·망치 수량, 충전 시각, 보상 기록, 소리·테마·광고 선택 및 로그인 세션이 저장됩니다. 어드밴스 기록은 온라인 순위에 공개하지 않습니다.</li>
+      <li>게임을 시작하면 게스트 인증을 위해 임의의 이용자 식별자를 사용합니다. Studio Sosim은 Supabase를 통해 인증·계정 관리, 클래식 순위, 출석 보상 확인과 중복 지급 방지를 처리합니다. 식별자, 닉네임, 클래식 최고 점수와 갱신 시각, 출석일·횟수와 보상 기록이 사용됩니다. 닉네임, 클래식 점수와 순위는 다른 이용자가 볼 수 있습니다.</li>
+      <li>이메일 로그인을 선택할 때만 이메일 주소로 인증 링크를 보냅니다. 게임 비밀번호를 받지 않습니다. iOS에서 Game Center 연결을 선택하면 Apple의 게임별 플레이어 식별자와 인증 정보를 확인합니다. 계정 연결 시 게스트 기록을 병합하고 더 높은 클래식 점수를 유지합니다.</li>
+      <li>온라인 기능의 오류 확인, 서비스 보호 및 부정 이용 방지를 위해 IP 주소, 접속 시각, 앱·기기 정보와 진단 기록이 자동 처리될 수 있습니다. 정확한 위치, 주소록, 사진이나 전화번호 입력을 요구하지 않습니다.</li>
+    </ul>
+
+    <h3>광고 서비스와 선택권</h3>
+    <p><strong>iOS 1.0.12와 Android 1.0.13</strong>에서는 Google AdMob과 Google UMP를 사용합니다. 광고 제공·측정, 동의 관리, 사기 방지와 오류 분석을 위해 IP 기반 대략적 위치, 기기 또는 앱 식별자, 광고 노출·상호작용, 성능과 오류 기록이 처리될 수 있습니다. Android에서는 기기 설정에 따라 광고 ID가 사용될 수 있습니다. 제공되는 지역에서는 게임 설정에서 광고 개인정보 선택을 변경할 수 있습니다.</p>
+    <p><strong>iOS 1.0.13</strong>에서는 Google 광고와 배너를 사용하지 않습니다. 구독하지 않은 이용자가 보상 광고 시청을 선택하고 광고 정보 처리를 허용했을 때만 Unity LevelPlay를 통해 Unity Ads에 비맞춤형 광고를 요청합니다. 광고 제공, 보상 확인 및 부정 이용 방지를 위해 IP 주소, 기기 식별자와 기기·앱 정보, 광고 이용 기록 및 진단 정보가 처리될 수 있습니다. 거절해도 게임을 계속할 수 있지만 광고 보상은 받을 수 없습니다. ‘설정’의 광고 개인정보 선택에서 허용을 철회할 수 있습니다.</p>
+    <h3>구독 확인과 결제</h3>
+    <p>iOS 1.0.13의 결제·갱신·환불은 Apple이 처리합니다. 앱은 StoreKit에서 받은 서명된 거래, 상품 식별자, 만료와 취소·환불 상태를 기기에서 확인하여 구독 혜택을 제공하거나 복원합니다. Studio Sosim은 결제 카드 번호나 Apple 계정 비밀번호를 받지 않습니다.</p>
+
+    <h3>보관, 보호 및 국외 처리</h3>
+    <p>계정·순위와 출석 기록은 계정을 유지하는 동안 보관합니다. 앱 삭제 시 기기 데이터는 일반적으로 삭제되며 기기 백업은 남을 수 있습니다. 서버의 계정은 별도로 삭제해야 합니다. 서비스에 필요한 범위에서 HTTPS 암호화와 접근 제한을 사용하며 개인정보를 판매하지 않습니다.</p>
+    <p>이용자가 온라인 기능, 로그인, 광고 또는 결제를 이용할 때 관련 정보는 암호화된 네트워크 연결을 통해 각 서비스로 전송될 수 있습니다. 서비스 제공에 필요한 인증·저장 처리와 이용자가 선택한 서비스에 따라 국외에서 처리될 수 있습니다. 선택 기능을 이용하지 않거나 광고 허용을 철회하고 계정 삭제를 요청할 수 있습니다. 이 경우 해당 서비스나 온라인 기록을 이용하지 못할 수 있습니다.</p>
+    <ul>
+      <li><a href="https://supabase.com/privacy">Supabase</a>는 인증과 게임 데이터 저장을 지원합니다. 서비스 운영·지원 과정에서 미국과 싱가포르 등에서 정보가 처리될 수 있습니다.</li>
+      <li><a href="https://policies.google.com/privacy?hl=ko">Google</a>과 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a>는 각 버전의 광고 데이터를 미국 등에서 처리할 수 있습니다. Unity의 경우 이스라엘도 포함될 수 있으며 보안·부정 이용 방지용 식별자와 일부 정산 기록은 최대 24개월간 보관할 수 있습니다.</li>
+      <li>Apple은 미국 등에서 <a href="https://www.apple.com/legal/privacy/data/ko/game-center/">Game Center</a>와 <a href="https://www.apple.com/legal/privacy/data/ko/app-store/">App Store</a> 정보를 처리할 수 있습니다. 각 사업자가 직접 처리하는 정보의 보관 기간과 문의 방법은 연결된 방침에서 확인할 수 있습니다.</li>
+    </ul>
+
+    <div class="remove">
+      <h2 id="ko-delete">계정 및 데이터 삭제</h2>
+      <ol>
+        <li>삭제할 젬팝 계정으로 로그인하세요.</li>
+        <li><strong>설정 → 계정 관리 → 계정 삭제</strong>를 선택하고 확인하세요.</li>
+      </ol>
+      <p>삭제를 완료하면 젬팝 서버의 해당 계정, 연결된 이메일 정보, 닉네임, 클래식 점수와 순위, 출석 등 관련 기록과 Game Center 연결이 삭제되어 복구할 수 없습니다. Apple 계정과 이메일 서비스 계정은 그대로 유지됩니다.</p>
+      <p>앱을 열 수 없거나 게스트 기록을 삭제하려면 게임 닉네임과 요청 내용을 적어 이메일로 보내세요. 본인 확인에 필요한 최소 정보만 요청합니다. 비밀번호나 인증 링크는 보내지 마세요.</p>
+      <a href="mailto:studiososim@gmail.com?subject=Tanggu%20Gempop%20%E2%80%93%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C">이메일로 젬팝 계정 삭제 요청</a>
+      <p>계정 삭제만으로 Apple 구독이 해지되지 않습니다. <a href="https://support.apple.com/ko-kr/118428">구독은 별도로 해지하세요.</a></p>
+    </div>
+    <h3>권리와 문의</h3>
+    <p>이용자와 법정대리인은 정보 열람·정정·삭제, 처리 정지, 동의 철회를 요청할 수 있습니다. 닉네임은 앱에서 변경할 수 있습니다. 보호자는 아동의 계정과 기기 설정을 확인해 주세요. 요청은 본인 확인 후 지체 없이 처리하며 보관 목적이 끝난 전자 기록은 복구할 수 없도록 삭제합니다. 법령상 의무가 있는 경우에만 필요한 기록을 해당 기간 동안 별도로 보관합니다.</p>
+    <p>Studio Sosim 개인정보 문의 담당 · <a href="mailto:studiososim@gmail.com">studiososim@gmail.com</a></p>
+    <p class="revision">이전 안내는 2026년 9월 4일자입니다. 탱구는 Studio Sosim의 창작 캐릭터이며 일부 그래픽 제작과 보정에 AI 도구를 사용했습니다.</p>
+  </article>
+  <article id="en" lang="en">
+    <h1>Tanggu Gempop</h1>
+    <p>Place gem blocks on an 8×8 board to fill rows and columns. Beat your best score in Classic or play through the Advance stages on your own.</p>
+    <div class="links">
+      <a href="https://apps.apple.com/kr/app/id6808045246">App Store</a>
+      <a href="https://play.google.com/store/apps/details?id=com.studiososim.tanggugempop">Google Play</a>
+      <a href="mailto:studiososim@gmail.com?subject=Tanggu%20Gempop">Support</a>
+    </div>
+    <div class="actions">
+      <a href="#en-plans">Ads and subscriptions</a>
+      <a href="#en-privacy">Privacy policy</a>
+      <a href="#en-delete">Delete account</a>
+    </div>
+
+    <h2 id="en-plans">Ads and subscriptions</h2>
+    <p><strong>The current releases, iOS 1.0.12 and Android 1.0.13,</strong> have no monthly subscriptions. You may see a banner during play. Optional rewarded ads can grant a heart, a hammer or a chance to continue a game.</p>
+    <p class="note"><strong>Coming to iOS.</strong> The following changes apply once iOS 1.0.13 is released and you install the update. Android is unchanged.</p>
+    <div class="plans">
+      <div><strong>Unlimited Hearts</strong><b>US$4.99/month</b>₩7,700/month in Korea<br>Unlimited hearts and no ads</div>
+      <div><strong>Unlimited Hearts &amp; Hammers</strong><b>US$5.99/month</b>₩9,900/month in Korea<br>Unlimited hearts and hammers, no ads</div>
+    </div>
+    <p>Choose one plan. Check the local price shown by the App Store before purchase. Both plans renew automatically each month. You can buy or restore a subscription without signing in to Game Center. To restore a plan, use the same Apple Account and choose Restore Purchases in the subscription window.</p>
+    <p>Upgrading to include hammers takes effect immediately. Switching to hearts only takes effect at the next renewal. If you cancel, your benefits last through the paid period. <a href="https://support.apple.com/en-us/118428">Manage or cancel your Apple subscription</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></p>
+    <p>The new iOS version removes banners. While a subscription is active, the game neither requests nor displays ads. Other players can choose to watch or skip rewarded ads. Check-ins award one hammer on each of days 1–6 and three on day 7. The seventh check-in does not grant a timed unlimited-play session.</p>
+
+    <h2 class="policy" id="en-privacy">Privacy Policy</h2>
+    <p class="revision">Studio Sosim · Revised December 21, 2026</p>
+    <p>This notice applies to the current releases from the revision date. The new iOS ad and subscription provisions apply when you start using that version. This update explains the ad services for each platform and version, subscription checks, check-in records and account deletion.</p>
+    <h3>Gameplay and account information</h3>
+    <ul>
+      <li>Your device stores scores, your highest Advance stage, hearts, hammers, refill times, reward history, sound and theme preferences, ad choices and your sign-in session. Advance records stay off the online leaderboard.</li>
+      <li>The game uses a random identifier for guest authentication at launch. Studio Sosim uses Supabase for authentication, account management, Classic rankings, check-ins and preventing duplicate rewards. This involves your player ID, nickname, Classic best score, update time, check-in dates and count, and reward records. Other players can see your nickname, Classic score and rank.</li>
+      <li>We use your email address to send a sign-in link only if you choose email sign-in. The game does not ask for a password. If you link Game Center on iOS, we verify your game-specific Apple player ID and authentication information. Linking merges your guest record and keeps the higher Classic score.</li>
+      <li>Online services may automatically process IP addresses, access times, device and app information and diagnostics for troubleshooting, security and abuse prevention. The game does not ask you for precise location, contacts, photos or a phone number.</li>
+    </ul>
+
+    <h3>Advertising services and choices</h3>
+    <p><strong>iOS 1.0.12 and Android 1.0.13</strong> use Google AdMob and Google UMP. They may process approximate location derived from IP address, device or app identifiers, ad views and interactions, performance and error logs to deliver and measure ads, manage consent, detect fraud and troubleshoot. Android may use the advertising ID according to your device settings. Where available, use the game settings to review your ad privacy choices.</p>
+    <p><strong>iOS 1.0.13</strong> has no Google ads or banners. Only when a player without an active subscription chooses to watch a rewarded ad and allows the related data processing does the game request a non-personalized ad from Unity Ads through Unity LevelPlay. Unity may process your IP address, device identifiers, device and app details, ad interactions and diagnostics to deliver the ad, verify rewards and prevent fraud. If you decline, you can keep playing but cannot claim the ad reward. You can withdraw permission in Settings under Ad Privacy Choices.</p>
+    <h3>Payment and subscription checks</h3>
+    <p>Apple handles payments, renewals and refunds on iOS 1.0.13. The game checks signed StoreKit transactions, product IDs, expiration, revocation and refund status on your device to grant or restore benefits. Studio Sosim does not receive your payment card number or Apple Account password.</p>
+
+    <h3>Retention, security and processing abroad</h3>
+    <p>We retain account, ranking and check-in records while the account exists. Removing the app normally deletes local data, although device backups may remain. Server accounts require separate deletion. We use HTTPS encryption and restrict access to service data. Studio Sosim does not sell personal information.</p>
+    <p>When you use online features, sign in, view an ad or make a purchase, the relevant information may go to the providers over encrypted connections. Processing for authentication, storage and services you select may take place outside your country. You may skip optional services, withdraw ad permission or request account deletion. You may then lose access to those features or online records.</p>
+    <ul>
+      <li><a href="https://supabase.com/privacy">Supabase</a> supports authentication and game data storage. Operations and support may involve processing in countries including the United States and Singapore.</li>
+      <li><a href="https://policies.google.com/privacy?hl=en">Google</a> and <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a> may process ad data for the versions listed above in the United States and other countries. Unity may also process data in Israel and retain anti-fraud and security identifiers and certain billing records for up to 24 months.</li>
+      <li>Apple may process <a href="https://www.apple.com/legal/privacy/data/en/game-center/">Game Center</a> and <a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store</a> information in the United States and other countries. The linked privacy notices explain each provider’s retention practices and how to contact them.</li>
+    </ul>
+    <div class="remove">
+      <h2 id="en-delete">Delete your account and data</h2>
+      <ol>
+        <li>Sign in to the Tanggu Gempop account you want to delete.</li>
+        <li>Select <strong>Settings → Account → Delete Account</strong> and confirm.</li>
+      </ol>
+      <p>Deletion permanently removes the game account, associated email information, nickname, Classic scores and ranking, check-in and related records, and the Game Center link from the game server. Your Apple Account and email service account remain intact.</p>
+      <p>If you cannot open the game or want to delete guest records, email us your game nickname and request. We ask only for the minimum information needed to verify your request. Do not send passwords or sign-in links.</p>
+      <a href="mailto:studiososim@gmail.com?subject=Tanggu%20Gempop%20account%20deletion">Request account deletion by email</a>
+      <p>Deleting your account does not cancel an Apple subscription. <a href="https://support.apple.com/en-us/118428">Cancel it separately.</a></p>
+    </div>
+    <h3>Your rights and contact information</h3>
+    <p>You or your legal guardian can request access, correction, deletion or restricted processing and withdraw consent. You can edit your nickname in the game. Guardians should review children’s account and device settings. We act promptly after verification and permanently erase electronic records once their purpose ends. Where legally required, we keep only necessary records separately for the required period.</p>
+    <p>Studio Sosim privacy team · <a href="mailto:studiososim@gmail.com">studiososim@gmail.com</a></p>
+    <p class="revision">The previous notice was dated September 4, 2026. Tanggu is an original Studio Sosim character. We used AI-assisted tools to create or refine some artwork.</p>
   </article>
   <footer>© 2026 Studio Sosim · <a href="assets/fonts/OFL-NotoSansKR.txt">Font license</a></footer>
 </main>
 <script>
-  const buttons=[...document.querySelectorAll('[data-lang]')],panels=[...document.querySelectorAll('section')];
-  buttons.forEach(button=>button.addEventListener('click',()=>{buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===button)));panels.forEach(x=>x.classList.toggle('active',x.id===button.dataset.lang));document.documentElement.lang=button.dataset.lang;}));
+  (() => {
+    const languageLinks = document.querySelectorAll('[data-lang]');
+    const views = document.querySelectorAll('article[lang]');
+    function showLanguage() {
+      const target = document.getElementById(location.hash === '#ja' ? 'en' : location.hash.slice(1));
+      const explicit = target && target.closest('article[lang]');
+      const lang = explicit ? explicit.lang : (/^ko\b/i.test(navigator.language) ? 'ko' : 'en');
+      document.documentElement.lang = lang;
+      for (const view of views) view.hidden = view.lang !== lang;
+      for (const link of languageLinks) {
+        if (link.dataset.lang === lang) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      }
+      if (explicit && target === explicit) window.scrollTo(0, 0);
+      else if (explicit) target.scrollIntoView();
+    }
+    window.addEventListener('hashchange', showLanguage);
+    showLanguage();
+  })();
 </script>
 </body>
 </html>
