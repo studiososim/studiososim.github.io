@@ -320,8 +320,11 @@
         <p><a href="#english" lang="en">English privacy policy</a></p>
 <section id="overview">
 <h2>이용 중인 버전을 확인해 주세요</h2>
-<p>별도 회원가입 없이 게임을 즐길 수 있습니다. 2026년 9월 29일 개정한 기존 방침은 현재 출시된 iOS 1.0.7과 Android 1.0.9에 계속 적용됩니다. 두 버전은 Google AdMob 배너와 선택형 보상 광고를 제공합니다.</p>
+<p>별도 회원가입 없이 게임을 즐길 수 있습니다. 2026년 9월 29일 개정한 기존 방침은 iOS 1.0.7과 Android 1.0.9에 계속 적용됩니다. 두 버전은 Google AdMob 배너와 선택형 보상 광고를 제공합니다.</p>
 <div class="notice">
+<h3>Android 1.1.0의 하트와 Google Play 구독</h3>
+<p>공개용 빌드 10028부터 배너와 AdMob을 제거하고, 구독하지 않은 사용자가 광고 보기를 선택할 때만 Unity LevelPlay를 통해 Unity Ads 보상형 광고를 요청합니다. 한 편을 끝까지 시청하면 하트 1개를 받습니다. 아래 Unity의 정보 처리 안내가 동일하게 적용됩니다. 앱은 Android 광고 ID 권한을 요청하지 않습니다. 내부 결제 테스트 빌드 10027에서는 광고가 제공되지 않습니다.</p>
+<p>무제한 하트는 선택 사항인 월 자동 갱신 구독입니다. 구독 중에는 광고를 요청하거나 표시하지 않으며 하트 차감 없이 플레이할 수 있습니다. Google Play에서 가격을 표시하고 결제를 처리합니다. 앱은 기기에서 상품 ID, 구매 토큰과 구매 상태를 확인해 구독을 적용하고 복원합니다. 개발자 서버에 결제 카드 정보를 저장하지 않습니다. 앱의 구매 복원 버튼으로 다시 확인할 수 있습니다. 앱을 삭제해도 구독은 해지되지 않습니다. <a href="https://play.google.com/store/account/subscriptions">Google Play 정기 결제 관리 및 해지</a></p>
 <h3>iOS 1.1.0의 선택형 광고</h3>
 <p>iOS 1.1.0으로 업데이트한 날부터 적용됩니다. 이전 테스트 버전의 Game Center 로그인 기능은 제공하지 않습니다. AdMob과 배너를 제거합니다. 하트는 30분마다 1개씩 최대 5개까지 충전됩니다. ‘광고 보기’를 선택해야 광고를 요청하며 시청을 완료하면 하트 1개를 받습니다. 광고를 불러오지 못하면 앱은 자동으로 다시 요청하지 않습니다.</p></div>
 <p>Unity LevelPlay와 Unity Ads는 광고 제공과 측정, 오류 진단, 부정 이용 방지를 위해 기기 및 사용자 식별자, IP 주소와 대략적 위치, 기기 및 앱 정보, 광고 상호작용과 진단 정보를 처리할 수 있습니다. 앱은 Unity에 구독 거래 내역을 직접 전송하지 않습니다. <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq">Unity 개인정보 처리 안내</a></p>
@@ -357,7 +360,7 @@
 <section id="english" lang="en">
 <h2>Tanggu Arithmetic Puzzle · Privacy Policy</h2>
 <p>Studio Sosim · Revised December 22, 2026 · <a href="#overview" lang="ko">한국어</a></p>
-<p>No separate registration is required. The policy revised on September 29, 2026 continues to apply to the public versions, iOS 1.0.7 and Android 1.0.9. Both use Google AdMob banners and optional rewarded ads.</p>
+<p>No separate registration is required. The policy revised on September 29, 2026 continues to apply to iOS 1.0.7 and Android 1.0.9. Both use Google AdMob banners and optional rewarded ads.</p>
 <div class="notice"><h3>Optional videos in iOS 1.1.0</h3>
 <p>These changes apply when you update to iOS 1.1.0. This version removes AdMob and banners and does not offer the earlier test build’s Game Center sign-in. One heart refills every 30 minutes, up to five. Choose Watch Ad to request a video. Completing it earns one heart. The app does not automatically retry failed requests.</p></div>
 <p>Unity LevelPlay and Unity Ads may process user and device identifiers, IP address, approximate location, app and device information, ad interactions and diagnostics for ad delivery, measurement, troubleshooting and fraud prevention. The app does not send subscription transactions directly to Unity. <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq">Unity privacy information</a></p>
@@ -365,6 +368,9 @@
 <p>Subscribers can play, skip and continue without spending hearts or waiting for refills. The app does not request or display ads during an active subscription.</p>
 <p>The plan renews monthly. Apple shows your local price before purchase and handles payment. The app uses StoreKit 2 on your device to verify purchases, renewals, expirations and refunds. Studio Sosim does not store card details on its servers.</p>
 <p>Use Restore Purchases in the app to check your entitlement. Manage or cancel renewal under Subscriptions in your Apple Account settings. Uninstalling the app does not cancel renewal. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple standard terms</a> · <a href="https://www.apple.com/legal/privacy/en-ww/">Apple Privacy Policy</a></p>
+<h3>Android 1.1.0 and Google Play subscriptions</h3>
+<p>Starting with production build 10028, there are no banners or AdMob. Only non-subscribers who choose Watch Ad request a Unity Ads rewarded video through LevelPlay. Completing one video awards one heart. The Unity data practices above apply. The app does not request Android advertising ID permission. Internal billing build 10027 does not serve ads.</p>
+<p>Unlimited Hearts is an optional monthly auto-renewing subscription. Subscribers play without spending hearts and the app neither requests nor displays ads for them. Google Play displays prices and handles payment. The app checks the product ID, purchase token and purchase status on your device to apply or restore access. The developer does not store payment card details on its servers. Use Restore Purchases to check again. Uninstalling does not cancel renewal. <a href="https://play.google.com/store/account/subscriptions">Manage or cancel on Google Play</a>.</p>
 <h3>Game data</h3>
 <p>Your nickname, scores, progress, hearts, refill times and settings are stored on your device. Supabase receives an app-generated anonymous identifier, nickname, best scores by mode and update information for Brain and Speed rankings. Nickname, rank and score are public. Connection logs may include IP addresses. Avoid personal information in nicknames. We use your email address and message to respond to support requests.</p>
 <h3>Ads in iOS 1.0.7 and Android 1.0.9</h3>
