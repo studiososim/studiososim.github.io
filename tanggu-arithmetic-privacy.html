@@ -322,14 +322,11 @@
 <h2>이용 중인 버전을 확인해 주세요</h2>
 <p>별도 회원가입 없이 게임을 즐길 수 있습니다. 2026년 9월 29일 개정한 기존 방침은 현재 출시된 iOS 1.0.7과 Android 1.0.9에 계속 적용됩니다. 두 버전은 Google AdMob 배너와 선택형 보상 광고를 제공합니다.</p>
 <div class="notice">
-<h3>1.1.0 테스트 버전에서 달라지는 점</h3>
-<p>아래 변경 사항은 iOS 1.1.0(2448) 또는 Android 1.1.0(10018)을 설치한 시점부터 적용됩니다. 두 테스트 버전에서 AdMob과 Google UMP, 배너를 제거했습니다. 보상 광고를 포함해 광고를 요청하거나 표시하지 않습니다.</p>
-<p>일반 하트는 30분마다 1개씩 최대 5개까지 충전됩니다. Game Center와 월 구독은 iOS에서만 테스트 중입니다. 아직 스토어에서 구독을 판매하지 않습니다.</p>
-</div>
-<h3>iOS 1.1.0에서 Game Center 이용하기</h3>
-<p>로그인 버튼을 누를 때만 인증을 시작합니다. 이미 연결했다면 앱이 연결 상태를 확인합니다. Apple이 제공하는 별명과 게임별 플레이어 ID는 연결 상태를 표시하고 확인하기 위해 메모리에서만 사용합니다. 이 정보를 Supabase 순위 기록과 합치지 않습니다. 로그아웃은 기기의 설정에서 Game Center를 열어 진행할 수 있습니다.</p>
+<h3>iOS 1.1.0의 선택형 광고</h3>
+<p>iOS 1.1.0으로 업데이트한 날부터 적용됩니다. 이전 테스트 버전의 Game Center 로그인 기능은 제공하지 않습니다. AdMob과 배너를 제거합니다. 하트는 30분마다 1개씩 최대 5개까지 충전됩니다. ‘광고 보기’를 선택해야 광고를 요청하며 시청을 완료하면 하트 1개를 받습니다. 광고를 불러오지 못하면 앱은 자동으로 다시 요청하지 않습니다.</p></div>
+<p>Unity LevelPlay와 Unity Ads는 광고 제공과 측정, 오류 진단, 부정 이용 방지를 위해 기기 및 사용자 식별자, IP 주소와 대략적 위치, 기기 및 앱 정보, 광고 상호작용과 진단 정보를 처리할 수 있습니다. 앱은 Unity에 구독 거래 내역을 직접 전송하지 않습니다. <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq">Unity 개인정보 처리 안내</a></p>
 <h3>iOS 1.1.0 월 구독과 구매 복원</h3>
-<p>구독 기간에는 하트 차감이나 충전 대기 없이 게임, 패스, 이어서 풀기를 이용할 수 있습니다. 구독과 구매 복원에는 Game Center 로그인이 필요하지 않습니다.</p>
+<p>구독 기간에는 하트 차감이나 충전 대기 없이 게임, 패스, 이어서 풀기를 이용할 수 있습니다. 구독 중에는 광고를 요청하거나 표시하지 않습니다.</p>
 <p>구독은 매월 자동 갱신되며 결제 전 Apple 구매 화면에 현지 가격이 표시됩니다. Apple이 결제를 처리하고 앱은 기기에서 StoreKit 2로 구매·갱신·만료·환불 상태를 검증합니다. 개발자 서버에는 카드 정보가 저장되지 않습니다.</p>
 <p>앱의 ‘구매 복원’으로 구독 상태를 다시 확인할 수 있습니다. 기기 설정에서 Apple 계정의 ‘구독’을 열어 관리하거나 해지하세요. 앱을 삭제해도 자동 갱신은 취소되지 않습니다. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 표준 이용약관</a> · <a href="https://www.apple.com/legal/privacy/kr/">Apple 개인정보 처리방침</a></p>
 </section>
@@ -361,13 +358,11 @@
 <h2>Tanggu Arithmetic Puzzle · Privacy Policy</h2>
 <p>Studio Sosim · Revised December 22, 2026 · <a href="#overview" lang="ko">한국어</a></p>
 <p>No separate registration is required. The policy revised on September 29, 2026 continues to apply to the public versions, iOS 1.0.7 and Android 1.0.9. Both use Google AdMob banners and optional rewarded ads.</p>
-<div class="notice"><h3>What changes in the 1.1.0 test builds?</h3>
-<p>These changes apply when you install iOS 1.1.0 (2448) or Android 1.1.0 (10018). Both builds remove AdMob, Google UMP and banners. Neither requests or displays ads, including rewarded ads.</p>
-<p>One heart refills every 30 minutes, up to five. Game Center and monthly subscriptions are being tested on iOS only. Subscriptions are not yet on sale.</p></div>
-<h3>Optional Game Center sign-in on iOS 1.1.0</h3>
-<p>Authentication starts only when you tap Sign In. The app checks existing connections. It uses your Apple Game Center alias and game-specific player ID in memory to display and verify the connection. These details are kept separate from Supabase rankings. To sign out, open Game Center in device settings.</p>
+<div class="notice"><h3>Optional videos in iOS 1.1.0</h3>
+<p>These changes apply when you update to iOS 1.1.0. This version removes AdMob and banners and does not offer the earlier test build’s Game Center sign-in. One heart refills every 30 minutes, up to five. Choose Watch Ad to request a video. Completing it earns one heart. The app does not automatically retry failed requests.</p></div>
+<p>Unity LevelPlay and Unity Ads may process user and device identifiers, IP address, approximate location, app and device information, ad interactions and diagnostics for ad delivery, measurement, troubleshooting and fraud prevention. The app does not send subscription transactions directly to Unity. <a href="https://unity.com/legal/game-player-and-app-user-privacy-faq">Unity privacy information</a></p>
 <h3>Monthly subscription and purchase restoration on iOS 1.1.0</h3>
-<p>Subscribers can play, skip and continue without spending hearts or waiting for refills. You can subscribe and restore purchases without Game Center.</p>
+<p>Subscribers can play, skip and continue without spending hearts or waiting for refills. The app does not request or display ads during an active subscription.</p>
 <p>The plan renews monthly. Apple shows your local price before purchase and handles payment. The app uses StoreKit 2 on your device to verify purchases, renewals, expirations and refunds. Studio Sosim does not store card details on its servers.</p>
 <p>Use Restore Purchases in the app to check your entitlement. Manage or cancel renewal under Subscriptions in your Apple Account settings. Uninstalling the app does not cancel renewal. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple standard terms</a> · <a href="https://www.apple.com/legal/privacy/en-ww/">Apple Privacy Policy</a></p>
 <h3>Game data</h3>
