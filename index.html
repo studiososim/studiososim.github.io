@@ -407,6 +407,39 @@
       html { scroll-behavior: auto; }
       .lang-button { transition: none; }
     }
+    #farm-friends {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 116px minmax(0, 1fr);
+      gap: 12px 25px;
+      align-items: center;
+      background: linear-gradient(112deg, #fffdf6 35%, #e4f7d1);
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    #farm-friends img { width: 100%; height: auto; border-radius: 23%; box-shadow: 0 5px 10px #12395822; }
+    #farm-friends h2 { margin: 0; line-height: 1.4; }
+    #farm-friends h2 span { display: block; font-size: .98rem; color: #347452; }
+    #farm-friends p { margin: .28rem 0 0; }
+    #farm-friends .status { font-size: .92rem; font-weight: 700; color: #2f626e; }
+    #farm-friends .app-actions { margin: 0; grid-column: 2; }
+    #farm-friends .app-actions a { gap: .35rem; line-height: 1.4; justify-content: center; }
+    #farm-friends .app-actions a:first-child { background: #ffdf79; }
+    #farm-friends .app-actions span { font-size: .87rem; }
+    @media (min-width: 641px) {
+      #farm-friends img { grid-row: 1 / 3; }
+    }
+    @media (max-width: 640px) {
+      #farm-friends { grid-template-columns: 64px minmax(0, 1fr); column-gap: 14px; padding: 20px 16px; }
+      #farm-friends .summary { display: contents; }
+      #farm-friends h2 { font-size: 1.22rem; }
+      #farm-friends h2 span { font-size: .91rem; }
+      #farm-friends p, #farm-friends .app-actions { grid-column: 1/-1; margin: 0; }
+      #farm-friends .status span { display: block; }
+      #farm-friends .app-actions { display: grid; grid-template-columns: 4fr 5fr; gap: 7px; }
+      #farm-friends .app-actions a { font-size: .94rem; padding: 8px 4px; flex-direction: column; gap: 2px; border-radius: 18px; }
+      #farm-friends .app-actions span { font-size: .78rem; }
+    }
   </style>
 </head>
 <body>
@@ -430,6 +463,20 @@
           <div class="app-actions">
             <a href="tanggu-water-sort-privacy.html#support">고객지원 <span lang="en">Support</span></a>
             <a href="tanggu-water-sort-privacy.html">개인정보처리방침 <span lang="en">Privacy Policy</span></a>
+          </div>
+        </section>
+
+        <section class="app-card" id="farm-friends" aria-labelledby="farm-friends-title" lang="ko">
+          <img src="farm-friends-icon.png" alt="" width="116" height="116">
+          <div class="summary">
+            <h2 id="farm-friends-title">팜프렌즈 <span lang="en">Farm Friends by Studio Sosim</span></h2>
+            <p>씨앗을 심고 수확한 작물을 시장에 내다 팔아요. 내 취향대로 집을 꾸미고 친구를 초대해 보세요.</p>
+            <p lang="en">Plant seeds, sell your harvest at the market and invite friends over to your decorated cottage.</p>
+            <p class="status">App Store 심사 제출 준비 중 · Google Play 비공개 테스트 준비 중<br><span lang="en">Preparing for App Store review and Google Play closed testing</span></p>
+          </div>
+          <div class="app-actions">
+            <a href="farm-friends-privacy.html#support">고객지원 <span lang="en">Support</span></a>
+            <a href="farm-friends-privacy.html">개인정보처리방침 <span lang="en">Privacy Policy</span></a>
           </div>
         </section>
 
