@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-RfxH4h05P2Mum9FMrwLY259557vY+jdv1BazDmqewE8='; connect-src https://trhcshsfzhzskbjtlena.supabase.co; base-uri 'none'; form-action 'none'">
+<title>팜프렌즈 · 보호자 설정 | Farm Friends</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(#e0f4e5,#fff7e9) fixed;color:#453327;font:17px/1.6 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}main{margin:3vh auto;background:#fffcf5;width:min(94%,36em);padding:clamp(20px,5vw,40px);border:1px solid #e6e5d2;border-radius:26px;box-shadow:0 12px 35px #37573114}header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{font-weight:bold;color:#25604d}h1{font-size:1.5em;margin:18px 0;line-height:1.3}section{padding:1em;background:#fff2cf;border-radius:14px}label{display:flex;align-items:flex-start;gap:12px;margin:20px 0;cursor:pointer}input{margin-top:4px;accent-color:#1f6b54;width:22px;height:22px;flex:none}a{color:#11594b;text-underline-offset:3px}button{min-height:46px;font:inherit;font-weight:650;border-radius:14px;background:#fff;border:1px solid #ded1b8;color:#54381f;padding:8px 16px;cursor:pointer}button:disabled{opacity:.45;cursor:default}#allow{width:100%;background:#176a54;color:white;border:0;margin:8px 0 12px}#revoke{color:#8c3829}#result{color:#744423;font-weight:650}small{display:block;color:#695346;margin-top:12px}footer{font-size:.9em}
+</style></head><body><main>
+<header>Studio Sosim　/　팜프렌즈<button id="switch">English</button></header>
+<h1 id="title"></h1><p id="intro"></p>
+<section id="notice"></section>
+<p><a id="policy" href="farm-friends-privacy.html" target="_blank" rel="noopener noreferrer"></a></p>
+<div id="choices" hidden>
+<label><input id="adult" type="checkbox"><span id="relationship"></span></label>
+<label><input id="read" type="checkbox"><span id="required"></span></label>
+<label><input id="phrases" type="checkbox"><span id="optional"></span></label>
+<small id="note"></small>
+<button id="allow" disabled></button><footer><button id="deny" disabled></button><button id="revoke" disabled></button></footer>
+</div>
+<p id="result" role="status" aria-live="polite"></p>
+<small><a href="mailto:studiososim@gmail.com">studiososim@gmail.com</a> · ff-pv-90.1</small>
+</main><script>
+'use strict';
+(()=>{
+ const params=new URLSearchParams(location.search)
+ history.replaceState(null,'',location.pathname)
+ const q=id=>document.getElementById(id)
+ const fields=Object.fromEntries(['status','externalPayload','signature'].map(k=>[k,params.getAll(k).length===1?params.get(k):'']))
+ const valid=window===top && fields.status && fields.status.length<=1250 && /^[a-f0-9]{64}$/.test(fields.externalPayload||'') && /^[a-f0-9]{64}$/i.test(fields.signature||'')
+ let english=!navigator.language.startsWith('ko'),busy=false,state=valid?'idle':'invalid'
+ const ui={
+ title:['자녀의 온라인 이용 설정','Online play for your child'],
+ intro:['성인 인증 후 보호자가 직접 선택해 주세요. 설정을 저장해야 자녀의 온라인 이용이 시작됩니다.','After adult verification, choose whether your child may play online. Verification alone does not start play.'],
+ notice:['팜프렌즈는 농장 저장과 친구 기능을 위해 무작위 계정 식별자, 국가, 보호 설정, 농장 활동과 동의 기록을 처리합니다. 게임 이용 중 농장과 아바타가 다른 이용자에게 보일 수 있어요. 철회하면 다음 서버 요청부터 접속이 중단됩니다. 삭제 요청은 아래 이메일로 보내 주세요.','Farm Friends uses a random account identifier, country, safety settings, game activity and consent records to save the farm and support friend features. Other players may see the farm and avatar. Withdrawal stops access at the next server request. Contact us below for deletion.'],
+ policy:['개인정보처리방침과 보관 기간 보기','Privacy policy and retention'],
+ relationship:['저는 인증을 요청한 자녀의 법정대리인입니다.','I am the legal guardian of the child who made this request.'],
+ required:['개인정보처리방침을 읽었으며 자녀의 온라인 이용에 필요한 정보 처리에 동의합니다.','I have read the privacy policy and consent to the processing needed for my child to play online.'],
+ optional:['선택 · 정해진 인사말을 주고받도록 허용합니다. 자유 입력은 사용할 수 없어요.','Optional · Allow the exchange of preset greetings. Free typing stays off.'],
+ note:['다시 설정하거나 철회하려면 게임의 보호자 설정에서 같은 이메일로 인증을 요청하세요. 모르는 요청이면 창을 닫아 주세요.','Request verification again with the same email in Guardian settings to change or withdraw permission. Close this page if you do not recognize the request.'],
+ allow:['동의하고 온라인 이용 허용','Allow online play'],deny:['거절','Decline'],revoke:['기존 동의 철회','Withdraw consent'],
+ invalid:['유효한 인증 링크를 열어 주세요. 게임에서 새 인증을 요청할 수 있어요.','Open a valid verification link. You can request a new one in the game.'],
+ wait:['확인 중입니다.','Checking…'],idle:['',''],error:['처리 결과를 확인하지 못했어요. 게임에서 승인 상태를 확인한 뒤 필요하면 다시 인증해 주세요.','We could not confirm the result. Check permission in the game before requesting a new verification.'],
+ allowed:['온라인 이용을 허용했어요. 게임에서 승인 상태를 확인해 주세요.','Online play is allowed. Check permission in the game.'],
+ denied:['거절했어요. 온라인 이용이 차단됩니다.','Declined. Online play is off.'],
+ revoked:['동의를 철회했어요. 온라인 이용이 차단됩니다.','Consent withdrawn. Online play is off.']
+ }
+ const word=k=>ui[k][Number(english)]
+ function render(){
+   document.documentElement.lang=english?'en':'ko'
+   q('switch').textContent=english?'한국어':'English'
+   for(const k of Object.keys(ui))if(q(k))q(k).textContent=word(k)
+   q('policy').href='farm-friends-privacy.html#'+document.documentElement.lang
+   q('choices').hidden=!['idle','wait','error'].includes(state)
+   q('result').textContent=word(state)
+   const no=busy||!q('adult').checked
+   q('allow').disabled=no||!q('read').checked
+   q('deny').disabled=q('revoke').disabled=no
+   for(const k of ['adult','read','phrases'])q(k).disabled=busy
+ }
+ q('switch').onclick=()=>{english=!english;render()}
+ q('choices').onchange=render
+ for(const choice of ['allow','deny','revoke'])q(choice).onclick=async()=>{
+   if(!valid||busy||q('choices').hidden||q(choice).disabled)return
+   busy=true;state='wait';render()
+   try{
+     const res=await fetch('https://trhcshsfzhzskbjtlena.supabase.co/functions/v1/farm-guardian',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',redirect:'error',referrerPolicy:'no-referrer',cache:'no-store',signal:AbortSignal.timeout(15000),body:JSON.stringify({...fields,a:'decision',choice,policy:'ff-pv-90.1',relationship:q('adult').checked,read:q('read').checked,phrases:choice==='allow'&&q('phrases').checked})})
+     if(!res.ok||!(await res.json()).done)throw Error()
+     state=({allow:'allowed',deny:'denied',revoke:'revoked'})[choice]
+   }catch{state='error'}finally{busy=false;render()}
+ }
+ render()
+})()
+</script></body></html>
