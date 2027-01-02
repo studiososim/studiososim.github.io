@@ -15,7 +15,13 @@
   <nav><a href="#ko">한국어</a><a href="#en">English</a><a href="#ja">日本語</a><a href="tanggu-run-delete-account.html">계정 삭제 요청</a></nav>
   <section id="ko">
     <h2>한국어</h2><p>시행일: 2026년 9월 30일</p>
-    <h3>2026년 12월 23일 개정 · Android 1.3.20</h3>
+    <h3>iOS 1.3.11 · Android 1.3.21</h3><p>2027년 1월 2일 개정 · 업데이트 설치 시 적용</p><h3>탱구 런 · Studio Sosim</h3><p>게스트로 플레이하거나 iOS Game Center 또는 Android Google Play 게임즈를 연결할 수 있습니다. 기기에 진행 기록과 설정을 저장합니다. 계정 인증, 동기화, 순위와 보상 지급을 위해 Supabase에서 계정·세션 식별자, 닉네임, 점수, 아이템과 보상 기록을 처리합니다. 닉네임과 점수는 순위에 공개될 수 있습니다.</p>
+<p>스토어가 결제를 처리합니다. 구매 확인과 중복 지급 방지를 위해 상품 ID, 거래 ID 또는 구매 토큰 해시, 지급 기록을 계정과 연결합니다. 앱 삭제만으로 서버 기록은 지워지지 않습니다. 설정의 계정 삭제로 삭제를 요청할 수 있습니다. 법령상 보존이 필요한 기록은 해당 기간 보관됩니다.</p><h3>연령 확인과 아동 보호</h3><p>기기의 지역 설정에 따라 광고 허용 나이를 정합니다. 지역을 확인할 수 없거나 기준에 미달하면 광고를 요청하지 않습니다. 만 18세 미만은 기준을 충족해도 아동 보호 설정을 적용합니다. 맞춤 광고나 앱 간 추적을 요청하지 않습니다.</p>
+        <h3>광고 정보 처리·제공과 해외 전송</h3><p>동의하고 연령 기준을 충족한 경우에만 광고를 볼 수 있습니다. 동의하지 않아도 생년월일 입력 없이 플레이할 수 있습니다.</p>
+        <p>‘광고 보기’를 누르면 Unity LevelPlay와 Unity Ads가 비맞춤형 광고 제공, 게임 보상 확인과 부정 이용 방지를 위해 IP 주소와 대략적인 위치, 기기 정보와 식별자, 구매 관련 정보, 광고 노출·반응 및 진단 정보를 처리할 수 있습니다. 광고 요청과 시청 시 네트워크를 통해 Unity Technologies 및 관계사(미국, 이스라엘의 ironSource 등)로 전송될 수 있습니다.</p>
+        <p>Unity는 목적 달성에 필요한 기간 동안 보관합니다. 부정 이용 방지용 식별자와 일부 회계 기록은 최대 24개월 보관할 수 있으며 법적 의무나 분쟁에 따라 달라질 수 있습니다. Unity 개인정보 문의는 DPO@unity3d.com으로 보내 주세요.</p>
+        <p>생년월일은 기기에서 연령대를 확인한 뒤 폐기하며 전송하지 않습니다. 동의 상태와 확인 시각, 연령대와 적용 기준은 이 기기에만 저장합니다. 앱을 삭제하면 이 선택도 지워집니다. 설정의 개인정보 처리방침에서 ‘동의 안 함’을 누르면 이후 광고 요청과 관련 전송을 중단합니다. 철회 전 처리에는 영향을 주지 않습니다. </p>
+        <h3>이용약관과 구매</h3><p>광고 시청과 구매는 선택입니다. 광고를 끝까지 보면 화면에 표시된 보상을 받습니다. 모험 팩, 다이아, 마법 물약, 하트는 소모성 상품이며 자동 갱신되지 않습니다.</p><h3>개인정보 문의와 권리</h3><p>본인 또는 법정대리인은 아래 이메일로 열람, 정정, 삭제, 처리 정지 등을 요청하거나 관할 감독기관에 민원을 제기할 수 있습니다.</p><p><a href="tanggu-run-delete-account.html">계정 삭제 · Delete account</a> · studiososim@gmail.com</p><details><summary>이전 버전 안내</summary><h3>2026년 12월 23일 개정 · Android 1.3.20</h3>
     <p>이 버전을 설치한 경우 아래 내용이 이전 Android 버전의 이메일 로그인, 광고, 구매 안내를 대신합니다.</p>
     <ul><li>게스트로 플레이하거나 Google Play 게임즈로 로그인할 수 있습니다. Google에서 로그인한 사용자를 확인한 뒤 게임즈 플레이어 ID의 해시값과 게임 계정을 기존 Supabase에 연결합니다. 로그인한 기기를 확인하고 기록, 순위, 서버에 저장된 아이템을 불러오기 위해 계정 및 세션 식별자와 로그인 시각을 처리합니다.</li>
     <li>Google Play가 가격을 표시하고 결제를 처리합니다. 소모성 상품을 구매하면 서버가 Google Play에 구매 토큰을 보내 상품과 구매 상태를 검증합니다. 거래당 한 번만 지급하도록 게임 계정, 구매 토큰의 해시값, 상품 ID, 지급 시각과 내역을 Supabase에 기록합니다. 테스트 주문과 실제 주문을 구분하고 테스트 잔액은 기기에 따로 보관합니다.</li>
@@ -33,10 +39,16 @@
     <p>이 정보는 계정 인증, 게스트 기록 이전, 기록 저장·복원, 실시간 순위, 닉네임 중복 방지, 구매와 보상 중복 지급 방지, 부정 이용 방지와 안정성 개선에 사용됩니다. 앱은 비밀번호를 수집하거나 저장하지 않습니다. 기존 iOS 및 Android 공개 버전에서는 1.2부터 Google AdMob 배너 광고(게임 플레이 중에만 표시)와 사용자가 선택하는 보상 광고를 제공합니다. Google Mobile Ads SDK는 광고 제공, 분석, 부정 이용 방지 및 진단을 위해 IP 주소와 그로부터 추정한 대략적 위치, 앱·기기 식별자, 광고 노출·클릭 및 이용 정보, 오류·성능 진단 정보를 처리할 수 있습니다. Google UMP로 필요한 동의를 확인하며, 해당되는 지역에서는 앱 설정의 광고 개인정보 설정에서 선택을 변경할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 확인하세요.</p>
     <p>앱 설정의 <strong>계정 삭제</strong>에서 탱구 런 계정과 이메일, 닉네임, 점수, 순위, 다이아, 구매·보상 기록, 가방·장비·테마·진행 정보 및 Game Center 연결을 영구 삭제할 수 있습니다. 앱을 사용할 수 없는 경우 <a href="tanggu-run-delete-account.html">외부 계정 삭제 요청 페이지</a>에서도 삭제를 요청할 수 있습니다. 삭제 후에는 복구할 수 없습니다.</p>
     <p>일부 이미지, 아이콘, 배경음악 및 효과음 제작에는 생성형 AI 보조 도구가 사용되었습니다. 탱구는 제작자의 오리지널 캐릭터이며 이용자 개인정보를 AI 제작 도구에 입력하지 않습니다.</p>
-  </section>
+  </details></section>
   <section id="en" lang="en">
     <h2>English</h2><p>Effective September 30, 2026.</p>
-    <h3>December 23, 2026 update · Android 1.3.20</h3>
+    <h3>iOS 1.3.11 · Android 1.3.21</h3><p>Updated January 2, 2027 · Applies when you install the update</p><h3>Tanggu Run · Studio Sosim</h3><p>Play as a guest or connect Game Center on iOS or Google Play Games on Android. Progress and settings are stored on your device. We use Supabase to process account and session IDs, nicknames, scores, items and rewards for sign-in, syncing, rankings and delivery. Rankings may display your nickname and score.</p>
+<p>Your store processes payments. We link product IDs, transaction IDs or purchase token hashes and delivery records to your account to verify purchases and prevent duplicate rewards. Uninstalling does not delete server records. Request account deletion in Settings. Records required by law are kept for the applicable period.</p><h3>Age checks and children</h3><p>The ad age limit depends on your device region. We do not request ads if the region is unknown or you are below the limit. Eligible players under 18 still receive child protection settings. We do not request personalized ads or cross-app tracking.</p>
+        <h3>Ad data sharing and international transfers</h3><p>Only players who agree and meet the regional age limit can watch ads. You can disagree and play without entering a birth date.</p>
+        <p>When you tap Watch ad, Unity LevelPlay and Unity Ads may process your IP address, approximate location, purchase information, device information and identifiers, impressions, interactions and diagnostics for non-personalized ads, rewards and fraud prevention. During ad requests and playback, data may be sent over the network to Unity Technologies and affiliates in countries including the US and Israel (ironSource).</p>
+        <p>Unity keeps data as needed for these purposes. Fraud prevention identifiers and some accounting records may be kept for up to 24 months. Legal obligations or disputes may affect retention. Contact Unity at DPO@unity3d.com.</p>
+        <p>Your birth date is checked locally, discarded and never sent. Your choice, confirmation time, age group and threshold stay on this device. Deleting the app clears your choice. Select Disagree under Privacy Policy in Settings to stop future ad requests and transfers. Withdrawal does not affect past processing. </p>
+        <h3>Terms and purchases</h3><p>Ads and purchases are optional. Finish an ad to receive the displayed reward. The Adventure Pack, diamonds, potions and hearts are consumables with no automatic renewal.</p><h3>Your rights and contact</h3><p>You or your guardian can contact us below to request access, correction, deletion or restriction, or complain to your local data protection authority.</p><p><a href="tanggu-run-delete-account.html">계정 삭제 · Delete account</a> · studiososim@gmail.com</p><details><summary>Previous versions</summary><h3>December 23, 2026 update · Android 1.3.20</h3>
     <p>If you install this version, these details replace the earlier Android information on email sign-in, ads and purchases.</p>
     <ul><li>Play as a guest or sign in with Google Play Games. After Google verifies your identity, we link a hash of your player ID to your game account in Supabase. We process account and session identifiers and sign-in times to check the active device and retrieve scores, rankings and server-stored items.</li>
     <li>Google Play displays local prices and processes payments. Our server checks each consumable purchase with Google Play using the purchase token. To deliver each order once, we record the account, token hash, product ID, grant time and delivery history in Supabase. Test orders are separate and test balances stay on the device.</li>
@@ -53,10 +65,10 @@
     <p>The app starts automatically in guest mode. Email login uses a one-time verification link without a password or verification code. The link opens the Studio Sosim login webpage; tapping “Open Tanggu Run” returns to the app and signs the player in. Connecting a login merges the current guest nickname and game records into that Tanggu Run account. The session remains active until the player explicitly signs out or deletes the account. Tanggu Run accounts are separate from accounts for other Studio Sosim games.</p>
     <p>This information is used for authentication, guest-record migration, saving and restoring records, live rankings, nickname uniqueness, preventing duplicate purchase or reward grants, abuse prevention, and reliability. The app does not collect or store passwords. In existing public iOS and Android builds starting with version 1.2, Google AdMob provides banners only during gameplay and optional rewarded ads. The Google Mobile Ads SDK may process IP addresses and approximate location inferred from them, app or device identifiers, ad impressions and interactions, and crash and performance diagnostics for advertising, analytics, fraud prevention and diagnostics. Google UMP checks applicable consent requirements. Where available, Advertising Privacy Settings in the app lets you change your choices. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
     <p>Players can use <strong>Delete Account</strong> in Settings to permanently delete the Tanggu Run account, email, nickname, scores, ranks, diamonds, purchase and reward history, inventory, equipment, themes, progress, and Game Center link. If the app is unavailable, use the <a href="tanggu-run-delete-account.html">external account deletion request page</a>. Deleted information cannot be restored.</p>
-  </section>
+  </details></section>
   <section id="ja" lang="ja">
     <h2>日本語</h2><p>施行日：2026年9月30日</p>
-    <h3>2026年12月23日改定 · Android 1.3.20</h3>
+    <h3>iOS 1.3.11 · Android 1.3.21</h3><p>2027年1月2日改定・アップデートのインストール時から適用</p><p><a href="#en">最新のプライバシーポリシー（英語）</a></p><p><a href="tanggu-run-delete-account.html">계정 삭제 · Delete account</a> · studiososim@gmail.com</p><details><summary>旧バージョン</summary><h3>2026年12月23日改定 · Android 1.3.20</h3>
     <p>このバージョンでは、従来のAndroid版のメールログイン、広告、購入に関する説明に代わり、以下が適用されます。</p>
     <ul><li>ゲストで遊ぶか、Google Play ゲームにログインできます。Googleでの認証後、プレーヤーIDのハッシュ値を既存のSupabaseのゲームアカウントに関連付けます。利用中の端末の確認や記録、ランキング、サーバーに保存したアイテムの読み込みに、アカウントとセッションの識別子およびログイン日時を使用します。</li>
     <li>Google Playが価格の表示と決済を行います。消耗型商品の購入時はサーバーが購入トークンを使ってGoogle Playに購入状況を確認します。重複付与を防ぐため、アカウント、トークンのハッシュ値、商品ID、付与日時と履歴をSupabaseに記録します。テスト注文は区別し、テスト残高は端末内に別途保存します。</li>
@@ -71,7 +83,7 @@
     <p>Studio Sosimは、アカウント、記録保存、リアルタイムランキングの提供に必要な情報を処理します。Supabaseにはアプリ専用ユーザーID、メールリンクログイン選択時のメールアドレス、ニックネーム、最高距離、リアルタイム順位、ダイヤ、ハート・ショップ購入履歴、報酬履歴、所持品、装備、テーマ、進行状況を保存します。Game Centerログイン選択時には、アプリ専用Game Center識別子と連携状態を処理します。</p>
     <p>アプリはゲストとして自動的に開始します。メールログインはパスワードや確認コードを使わない一回限りのリンク方式です。Studio Sosimのログインページで「Tanggu Runを開く」を押すとアプリに戻ってログインし、ゲストの記録を統合します。ログイン状態は明示的なログアウトまたはアカウント削除まで維持されます。Tanggu Runのアカウントは他のStudio Sosimゲームとは別です。</p>
     <p>既存のiOSおよびAndroidの公開版では、バージョン1.2からゲームプレイ中のみ表示するGoogle AdMobバナーと任意のリワード広告を提供します。SDKは広告配信、分析、不正防止、診断のため、IPアドレスと推定される大まかな位置、アプリ・端末識別子、広告の表示・操作情報、クラッシュ・性能情報を処理する場合があります。Google UMPで必要な同意を確認し、対象地域ではアプリの広告プライバシー設定から選択を変更できます。<a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a>をご確認ください。設定の「アカウント削除」、またはアプリを使用できない場合は<a href="tanggu-run-delete-account.html">外部削除リクエストページ</a>から、アカウント、メール、ニックネーム、スコア、順位、ダイヤ、購入・報酬履歴、所持品、装備、テーマ、進行状況、Game Center連携を削除できます。削除後は復元できません。</p>
-  </section>
+  </details></section>
   <hr><p>Operator: Studio Sosim · Email: <a href="mailto:studiososim@gmail.com">studiososim@gmail.com</a></p>
   <p>© 2026 Studio Sosim. All rights reserved. · <a href="assets/fonts/OFL-NotoSansKR.txt">Noto Sans KR · SIL OFL 1.1</a></p>
 </main></body></html>
